@@ -1,41 +1,73 @@
 {
-  "computedAt": "2026-11-29T06:18:43.074Z",
-  "oddsSource": "2026-11-29T06:17:54.226Z",
+  "computedAt": "2026-11-30T04:08:02.138Z",
+  "oddsSource": "2026-11-30T04:07:13.797Z",
   "stale": false,
   "ratings": [
     {
       "team": "Arsenal FC",
       "league": "PL",
       "baseElo": 1928.8806937199029,
-      "oddsAdjustment": -2.6,
+      "oddsAdjustment": -19.7,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1926.3100678631154,
+      "msiLive": 1909.1751468623763,
       "msiLiveRank": 1,
       "injuries": null,
       "news": null,
       "nextFixture": {
-        "opponent": "Manchester City FC",
-        "date": "2026-11-29T16:30:00Z",
-        "marketWinProb": 0.6474530831099196,
-        "predictedWinProb": 0.6546722005965749,
-        "isHome": true
+        "opponent": "Brentford FC",
+        "date": "2026-12-02T20:15:00Z",
+        "marketWinProb": 0.6725067385444744,
+        "predictedWinProb": 0.7221511332616025,
+        "isHome": false
       },
       "lastUpdated": "2026-02-22T16:30:00Z"
     },
     {
-      "team": "FC Internazionale Milano",
-      "league": "SA",
-      "baseElo": 1887.6000842956398,
-      "oddsAdjustment": 0,
+      "team": "FC Barcelona",
+      "league": "PD",
+      "baseElo": 1856.7055995047353,
+      "oddsAdjustment": 23.5,
       "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1887.6000842956398,
+      "newsAdjustment": 7.7,
+      "msiLive": 1887.8619664306914,
       "msiLiveRank": 2,
       "injuries": null,
-      "news": null,
-      "nextFixture": null,
-      "lastUpdated": "2026-02-21T17:00:00Z"
+      "news": {
+        "eventCount": 3,
+        "totalAdjustment": 7.7,
+        "topEvents": [
+          {
+            "type": "star_signing",
+            "label": "Star Signing",
+            "headline": "Barcelona battle Arsenal & more for Serie A’s breakout star",
+            "daysAgo": 1,
+            "decayedImpact": 7.1
+          },
+          {
+            "type": "star_signing",
+            "label": "Star Signing",
+            "headline": "La Liga’s breakout star is ‘crazy’ to sign for Barcelona",
+            "daysAgo": 6,
+            "decayedImpact": 4.3
+          },
+          {
+            "type": "ownership_change",
+            "label": "Ownership Change",
+            "headline": "Valencia plot shock swoop for Barcelona outcast Marc-Andre ter Stegen as new owners look to make a splash",
+            "daysAgo": 10,
+            "decayedImpact": 1.4
+          }
+        ]
+      },
+      "nextFixture": {
+        "opponent": "RC Celta de Vigo",
+        "date": "2026-12-05T20:00:00Z",
+        "marketWinProb": 0.9405940594059405,
+        "predictedWinProb": 0.8655236177641633,
+        "isHome": true
+      },
+      "lastUpdated": "2026-02-22T15:15:00Z"
     },
     {
       "team": "FC Bayern München",
@@ -52,119 +84,80 @@
       "lastUpdated": "2026-02-21T14:30:00Z"
     },
     {
-      "team": "FC Barcelona",
-      "league": "PD",
-      "baseElo": 1856.7055995047353,
-      "oddsAdjustment": 24.6,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 3.8,
-      "msiLive": 1885.1276136055103,
-      "msiLiveRank": 4,
-      "injuries": null,
-      "news": {
-        "eventCount": 2,
-        "totalAdjustment": 3.8,
-        "topEvents": [
-          {
-            "type": "star_signing",
-            "label": "Star Signing",
-            "headline": "La Liga’s breakout star is ‘crazy’ to sign for Barcelona",
-            "daysAgo": 5,
-            "decayedImpact": 4.8
-          },
-          {
-            "type": "ownership_change",
-            "label": "Ownership Change",
-            "headline": "Valencia plot shock swoop for Barcelona outcast Marc-Andre ter Stegen as new owners look to make a splash",
-            "daysAgo": 9,
-            "decayedImpact": 1.5
-          }
-        ]
-      },
-      "nextFixture": {
-        "opponent": "RC Celta de Vigo",
-        "date": "2026-12-05T20:00:00Z",
-        "marketWinProb": 0.9430449069003285,
-        "predictedWinProb": 0.8655236177641633,
-        "isHome": true
-      },
-      "lastUpdated": "2026-02-22T15:15:00Z"
-    },
-    {
       "team": "Manchester City FC",
       "league": "PL",
       "baseElo": 1882.7637502328332,
-      "oddsAdjustment": -8,
+      "oddsAdjustment": -10.3,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1874.7511103856853,
+      "msiLive": 1872.4940527292524,
+      "msiLiveRank": 4,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "Leeds",
+        "date": "2026-12-02T19:30:00Z",
+        "marketWinProb": 0.7438551099611902,
+        "predictedWinProb": 0.8494071216685871,
+        "isHome": true
+      },
+      "lastUpdated": "2026-02-21T20:00:00Z"
+    },
+    {
+      "team": "FC Internazionale Milano",
+      "league": "SA",
+      "baseElo": 1887.6000842956398,
+      "oddsAdjustment": -23.9,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1863.7196324729216,
       "msiLiveRank": 5,
       "injuries": null,
       "news": null,
       "nextFixture": {
-        "opponent": "Arsenal FC",
-        "date": "2026-11-29T16:30:00Z",
-        "marketWinProb": 0.35254691689008044,
-        "predictedWinProb": 0.345327799403425,
-        "isHome": false
+        "opponent": "Torino FC",
+        "date": "2026-12-13T14:00:00Z",
+        "marketWinProb": 0.8835294117647059,
+        "predictedWinProb": 0.9499188565590062,
+        "isHome": true
       },
-      "lastUpdated": "2026-02-21T20:00:00Z"
+      "lastUpdated": "2026-02-21T17:00:00Z"
     },
     {
       "team": "Real Madrid CF",
       "league": "PD",
       "baseElo": 1825.8477265168146,
-      "oddsAdjustment": 4.8,
+      "oddsAdjustment": 11.5,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1830.6644326652774,
+      "msiLive": 1837.3008881043315,
       "msiLiveRank": 6,
       "injuries": null,
       "news": null,
       "nextFixture": {
         "opponent": "Real Sociedad de Fútbol",
         "date": "2026-12-02T18:00:00Z",
-        "marketWinProb": 0.7970479704797048,
+        "marketWinProb": 0.7982779827798278,
         "predictedWinProb": 0.7521466553192138,
         "isHome": false
       },
       "lastUpdated": "2026-02-21T17:30:00Z"
     },
     {
-      "team": "Paris Saint-Germain FC",
-      "league": "FL1",
-      "baseElo": 1795.1480389062017,
-      "oddsAdjustment": 2,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1797.1652673533104,
-      "msiLiveRank": 7,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "Toulouse FC",
-        "date": "2026-12-04T19:45:00Z",
-        "marketWinProb": 0.7905236907730673,
-        "predictedWinProb": 0.7774159881170002,
-        "isHome": false
-      },
-      "lastUpdated": "2026-02-21T20:05:00Z"
-    },
-    {
       "team": "Aston Villa FC",
       "league": "PL",
       "baseElo": 1805.941571009123,
-      "oddsAdjustment": -16,
+      "oddsAdjustment": -15.3,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1789.8952267046784,
-      "msiLiveRank": 8,
+      "msiLive": 1790.6557621479842,
+      "msiLiveRank": 7,
       "injuries": null,
       "news": null,
       "nextFixture": {
         "opponent": "Everton FC",
         "date": "2026-12-02T20:15:00Z",
-        "marketWinProb": 0.6450742240215924,
+        "marketWinProb": 0.6482479784366577,
         "predictedWinProb": 0.7708748927939664,
         "isHome": true
       },
@@ -174,18 +167,18 @@
       "team": "Liverpool FC",
       "league": "PL",
       "baseElo": 1771.1300464921312,
-      "oddsAdjustment": 18.2,
+      "oddsAdjustment": 14.9,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1789.3730402249657,
-      "msiLiveRank": 9,
+      "msiLive": 1786.0582466132153,
+      "msiLiveRank": 8,
       "injuries": null,
       "news": null,
       "nextFixture": {
-        "opponent": "Everton FC",
-        "date": "2026-11-29T12:00:00Z",
-        "marketWinProb": 0.7240473061760841,
-        "predictedWinProb": 0.5657486836697616,
+        "opponent": "Chelsea FC",
+        "date": "2026-12-05T12:30:00Z",
+        "marketWinProb": 0.5970744680851064,
+        "predictedWinProb": 0.45522011309290866,
         "isHome": false
       },
       "lastUpdated": "2026-02-22T14:00:00Z"
@@ -194,39 +187,59 @@
       "team": "Manchester United FC",
       "league": "PL",
       "baseElo": 1801.0621818184845,
-      "oddsAdjustment": -14.7,
+      "oddsAdjustment": -17,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1786.3788423644532,
-      "msiLiveRank": 10,
+      "msiLive": 1784.0886596238174,
+      "msiLiveRank": 9,
       "injuries": null,
       "news": null,
       "nextFixture": {
         "opponent": "Newcastle United FC",
         "date": "2026-12-02T20:15:00Z",
-        "marketWinProb": 0.45672436750998674,
+        "marketWinProb": 0.4350132625994695,
         "predictedWinProb": 0.5962724076928413,
         "isHome": false
       },
       "lastUpdated": "2026-02-23T20:00:00Z"
     },
     {
+      "team": "Paris Saint-Germain FC",
+      "league": "FL1",
+      "baseElo": 1795.1480389062017,
+      "oddsAdjustment": -13.6,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1781.5558570432447,
+      "msiLiveRank": 10,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "Toulouse FC",
+        "date": "2026-12-04T19:45:00Z",
+        "marketWinProb": 0.7917705735660847,
+        "predictedWinProb": 0.7774159881170002,
+        "isHome": false
+      },
+      "lastUpdated": "2026-02-21T20:05:00Z"
+    },
+    {
       "team": "Borussia Dortmund",
       "league": "BL1",
       "baseElo": 1782.46768121937,
-      "oddsAdjustment": -16.4,
+      "oddsAdjustment": -15.2,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1766.0331708187678,
+      "msiLive": 1767.312465120418,
       "msiLiveRank": 11,
       "injuries": null,
       "news": null,
       "nextFixture": {
-        "opponent": "Bayer 04 Leverkusen",
-        "date": "2026-11-29T18:30:00Z",
-        "marketWinProb": 0.5904887714663144,
-        "predictedWinProb": 0.7468556197368306,
-        "isHome": true
+        "opponent": "FC Schalke 04",
+        "date": "2026-12-06T14:30:00Z",
+        "marketWinProb": 0.728218465539662,
+        "predictedWinProb": 0.8221631401193117,
+        "isHome": false
       },
       "lastUpdated": "2026-02-21T17:30:00Z"
     },
@@ -234,17 +247,17 @@
       "team": "AC Milan",
       "league": "SA",
       "baseElo": 1745.7377585948946,
-      "oddsAdjustment": 7.4,
+      "oddsAdjustment": 5.1,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1753.09708217612,
+      "msiLive": 1750.8716196173434,
       "msiLiveRank": 12,
       "injuries": null,
       "news": null,
       "nextFixture": {
         "opponent": "Cagliari Calcio",
         "date": "2026-11-30T19:45:00Z",
-        "marketWinProb": 0.7400000000000001,
+        "marketWinProb": 0.733957219251337,
         "predictedWinProb": 0.7661670297747152,
         "isHome": false
       },
@@ -254,31 +267,31 @@
       "team": "SSC Napoli",
       "league": "SA",
       "baseElo": 1739.1781958627882,
-      "oddsAdjustment": 0.5,
+      "oddsAdjustment": -3.4,
       "injuryAdjustment": 0,
-      "newsAdjustment": -6.6,
-      "msiLive": 1733.088353326025,
+      "newsAdjustment": -6.3,
+      "msiLive": 1729.4870372284784,
       "msiLiveRank": 13,
       "injuries": null,
       "news": {
         "eventCount": 1,
-        "totalAdjustment": -6.6,
+        "totalAdjustment": -6.3,
         "topEvents": [
           {
             "type": "manager_sacked",
             "label": "Manager Sacked",
             "headline": "Enzo Maresca shuts down Massimiliano Allegri's mind games ahead of Man City vs Napoli",
-            "daysAgo": 5,
-            "decayedImpact": -10.9
+            "daysAgo": 6,
+            "decayedImpact": -10.5
           }
         ]
       },
       "nextFixture": {
-        "opponent": "US Sassuolo Calcio",
-        "date": "2026-11-29T14:00:00Z",
-        "marketWinProb": 0.716514954486346,
-        "predictedWinProb": 0.6586224625615082,
-        "isHome": false
+        "opponent": "US Lecce",
+        "date": "2026-12-05T19:45:00Z",
+        "marketWinProb": 0.8595848595848596,
+        "predictedWinProb": 0.8860993155192873,
+        "isHome": true
       },
       "lastUpdated": "2026-02-22T14:00:00Z"
     },
@@ -286,17 +299,17 @@
       "team": "Chelsea FC",
       "league": "PL",
       "baseElo": 1737.3298956322835,
-      "oddsAdjustment": -5,
+      "oddsAdjustment": -8.4,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1732.3114381560354,
+      "msiLive": 1728.92459165693,
       "msiLiveRank": 14,
       "injuries": null,
       "news": null,
       "nextFixture": {
         "opponent": "Crystal Palace FC",
         "date": "2026-12-02T19:30:00Z",
-        "marketWinProb": 0.7378516624040921,
+        "marketWinProb": 0.7604562737642586,
         "predictedWinProb": 0.7733671699792922,
         "isHome": true
       },
@@ -306,19 +319,19 @@
       "team": "AS Roma",
       "league": "SA",
       "baseElo": 1716.8441565869186,
-      "oddsAdjustment": -3.2,
+      "oddsAdjustment": 3.9,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1713.617414402692,
+      "msiLive": 1720.757513968326,
       "msiLiveRank": 15,
       "injuries": null,
       "news": null,
       "nextFixture": {
-        "opponent": "AC Monza",
-        "date": "2026-11-29T17:00:00Z",
-        "marketWinProb": 0.9129438717067584,
-        "predictedWinProb": 0.937803128743477,
-        "isHome": true
+        "opponent": "Bologna FC 1909",
+        "date": "2026-12-04T19:45:00Z",
+        "marketWinProb": 0.7197368421052632,
+        "predictedWinProb": 0.6709129935393149,
+        "isHome": false
       },
       "lastUpdated": "2026-02-22T19:45:00Z"
     },
@@ -326,141 +339,161 @@
       "team": "Villarreal CF",
       "league": "PD",
       "baseElo": 1721.9897041246466,
-      "oddsAdjustment": -8.8,
+      "oddsAdjustment": -12.8,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1713.2148418106806,
+      "msiLive": 1709.2314204386635,
       "msiLiveRank": 16,
       "injuries": null,
       "news": null,
       "nextFixture": {
-        "opponent": "RC Celta de Vigo",
-        "date": "2026-11-29T17:30:00Z",
-        "marketWinProb": 0.5124309392265194,
-        "predictedWinProb": 0.5837335063221998,
-        "isHome": false
+        "opponent": "Real Sociedad de Fútbol",
+        "date": "2026-12-05T17:30:00Z",
+        "marketWinProb": 0.6983311938382541,
+        "predictedWinProb": 0.7791258366136302,
+        "isHome": true
       },
       "lastUpdated": "2026-02-22T20:00:00Z"
-    },
-    {
-      "team": "Juventus FC",
-      "league": "SA",
-      "baseElo": 1716.0928279608552,
-      "oddsAdjustment": -4.8,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1711.3216319026133,
-      "msiLiveRank": 17,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "Como 1907",
-        "date": "2026-11-29T19:45:00Z",
-        "marketWinProb": 0.335149863760218,
-        "predictedWinProb": 0.4205106529686372,
-        "isHome": false
-      },
-      "lastUpdated": "2026-02-21T14:00:00Z"
     },
     {
       "team": "AFC Bournemouth",
       "league": "PL",
       "baseElo": 1710.5126839116374,
-      "oddsAdjustment": -1.8,
+      "oddsAdjustment": -2.7,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1708.681098429985,
-      "msiLiveRank": 18,
+      "msiLive": 1707.8207762791453,
+      "msiLiveRank": 17,
       "injuries": null,
       "news": null,
       "nextFixture": {
-        "opponent": "Fulham FC",
-        "date": "2026-11-29T14:05:00Z",
-        "marketWinProb": 0.5394190871369294,
-        "predictedWinProb": 0.4811009246158634,
-        "isHome": false
+        "opponent": "Brighton & Hove Albion FC",
+        "date": "2026-12-02T20:15:00Z",
+        "marketWinProb": 0.5978260869565217,
+        "predictedWinProb": 0.6223937736651481,
+        "isHome": true
       },
       "lastUpdated": "2026-02-21T17:30:00Z"
-    },
-    {
-      "team": "Como 1907",
-      "league": "SA",
-      "baseElo": 1706.8002096178004,
-      "oddsAdjustment": -1.2,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1705.5767200689315,
-      "msiLiveRank": 19,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "Juventus FC",
-        "date": "2026-11-29T19:45:00Z",
-        "marketWinProb": 0.6648501362397821,
-        "predictedWinProb": 0.5794893470313628,
-        "isHome": true
-      },
-      "lastUpdated": "2026-02-21T14:00:00Z"
-    },
-    {
-      "team": "Brighton & Hove Albion FC",
-      "league": "PL",
-      "baseElo": 1688.702246857458,
-      "oddsAdjustment": 14.9,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1703.6239274141315,
-      "msiLiveRank": 20,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "Newcastle United FC",
-        "date": "2026-11-29T14:05:00Z",
-        "marketWinProb": 0.7794676806083651,
-        "predictedWinProb": 0.6204601130730176,
-        "isHome": true
-      },
-      "lastUpdated": "2026-02-21T15:00:00Z"
     },
     {
       "team": "Brentford FC",
       "league": "PL",
       "baseElo": 1697.9529067809135,
-      "oddsAdjustment": 4.3,
+      "oddsAdjustment": 4.7,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1702.2660999071331,
-      "msiLiveRank": 21,
+      "msiLive": 1702.6430958650549,
+      "msiLiveRank": 18,
       "injuries": null,
       "news": null,
       "nextFixture": {
         "opponent": "Arsenal FC",
         "date": "2026-12-02T20:15:00Z",
-        "marketWinProb": 0.3122476446837147,
+        "marketWinProb": 0.3274932614555256,
         "predictedWinProb": 0.2778488667383974,
         "isHome": true
       },
       "lastUpdated": "2026-02-21T15:00:00Z"
     },
     {
+      "team": "Juventus FC",
+      "league": "SA",
+      "baseElo": 1716.0928279608552,
+      "oddsAdjustment": -14,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1702.0649036318446,
+      "msiLiveRank": 19,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "Udinese Calcio",
+        "date": "2026-12-06T17:00:00Z",
+        "marketWinProb": 0.8383838383838383,
+        "predictedWinProb": 0.8540160213681778,
+        "isHome": true
+      },
+      "lastUpdated": "2026-02-21T14:00:00Z"
+    },
+    {
+      "team": "Como 1907",
+      "league": "SA",
+      "baseElo": 1706.8002096178004,
+      "oddsAdjustment": -5.6,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1701.2241726354082,
+      "msiLiveRank": 20,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "AC Monza",
+        "date": "2026-12-05T14:00:00Z",
+        "marketWinProb": 0.8277153558052435,
+        "predictedWinProb": 0.8706904735127134,
+        "isHome": false
+      },
+      "lastUpdated": "2026-02-21T14:00:00Z"
+    },
+    {
       "team": "Atalanta BC",
       "league": "SA",
       "baseElo": 1717.984667492003,
-      "oddsAdjustment": -20.2,
+      "oddsAdjustment": -20,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1697.804800547192,
-      "msiLiveRank": 22,
+      "msiLive": 1698.0140575700852,
+      "msiLiveRank": 21,
       "injuries": null,
       "news": null,
       "nextFixture": {
         "opponent": "US Lecce",
         "date": "2026-11-30T17:30:00Z",
-        "marketWinProb": 0.6843501326259948,
+        "marketWinProb": 0.6913907284768213,
         "predictedWinProb": 0.7651567145500164,
         "isHome": false
       },
       "lastUpdated": "2026-02-22T14:00:00Z"
+    },
+    {
+      "team": "Brighton & Hove Albion FC",
+      "league": "PL",
+      "baseElo": 1688.702246857458,
+      "oddsAdjustment": -0.1,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1688.650787794228,
+      "msiLiveRank": 22,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "AFC Bournemouth",
+        "date": "2026-12-02T20:15:00Z",
+        "marketWinProb": 0.40217391304347827,
+        "predictedWinProb": 0.3776062263348518,
+        "isHome": false
+      },
+      "lastUpdated": "2026-02-21T15:00:00Z"
+    },
+    {
+      "team": "Newcastle United FC",
+      "league": "PL",
+      "baseElo": 1668.3196693437865,
+      "oddsAdjustment": 17,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1685.2931915384536,
+      "msiLiveRank": 23,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "Manchester United FC",
+        "date": "2026-12-02T20:15:00Z",
+        "marketWinProb": 0.5649867374005305,
+        "predictedWinProb": 0.40372759230715877,
+        "isHome": true
+      },
+      "lastUpdated": "2026-02-21T20:00:00Z"
     },
     {
       "team": "Club Atlético de Madrid",
@@ -470,7 +503,7 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1683.2776645105162,
-      "msiLiveRank": 23,
+      "msiLiveRank": 24,
       "injuries": null,
       "news": null,
       "nextFixture": null,
@@ -484,7 +517,7 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1682.6595309797685,
-      "msiLiveRank": 24,
+      "msiLiveRank": 25,
       "injuries": null,
       "news": null,
       "nextFixture": null,
@@ -498,103 +531,51 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1675.8988702346653,
-      "msiLiveRank": 25,
+      "msiLiveRank": 26,
       "injuries": null,
       "news": null,
       "nextFixture": null,
       "lastUpdated": "2026-02-21T15:15:00Z"
     },
     {
-      "team": "Bayer 04 Leverkusen",
+      "team": "VfB Stuttgart",
       "league": "BL1",
-      "baseElo": 1659.5203361813092,
-      "oddsAdjustment": 12.4,
+      "baseElo": 1657.3397676409984,
+      "oddsAdjustment": 10.2,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1671.9164705661683,
-      "msiLiveRank": 26,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "Borussia Dortmund",
-        "date": "2026-11-29T18:30:00Z",
-        "marketWinProb": 0.4095112285336856,
-        "predictedWinProb": 0.2531443802631694,
-        "isHome": false
-      },
-      "lastUpdated": "2026-02-21T14:30:00Z"
-    },
-    {
-      "team": "Racing Club de Lens",
-      "league": "FL1",
-      "baseElo": 1670.8882485762786,
-      "oddsAdjustment": -3.3,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1667.6214837547946,
+      "msiLive": 1667.4986564576338,
       "msiLiveRank": 27,
       "injuries": null,
       "news": null,
       "nextFixture": {
-        "opponent": "Le Havre AC",
-        "date": "2026-12-05T19:45:00Z",
-        "marketWinProb": 0.8192019950124688,
-        "predictedWinProb": 0.837033169031573,
+        "opponent": "1. FC Union Berlin",
+        "date": "2026-12-12T14:30:00Z",
+        "marketWinProb": 0.8421052631578947,
+        "predictedWinProb": 0.783149369857226,
         "isHome": true
       },
-      "lastUpdated": "2026-02-21T16:00:00Z"
+      "lastUpdated": "2026-02-22T18:30:00Z"
     },
     {
-      "team": "Newcastle United FC",
+      "team": "Everton FC",
       "league": "PL",
-      "baseElo": 1668.3196693437865,
-      "oddsAdjustment": -2.7,
+      "baseElo": 1660.1770830638818,
+      "oddsAdjustment": 6.2,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1665.615256359543,
+      "msiLive": 1666.4097966450067,
       "msiLiveRank": 28,
       "injuries": null,
       "news": null,
       "nextFixture": {
-        "opponent": "Brighton & Hove Albion FC",
-        "date": "2026-11-29T14:05:00Z",
-        "marketWinProb": 0.22053231939163498,
-        "predictedWinProb": 0.3795398869269824,
+        "opponent": "Aston Villa FC",
+        "date": "2026-12-02T20:15:00Z",
+        "marketWinProb": 0.35175202156334234,
+        "predictedWinProb": 0.22912510720603363,
         "isHome": false
       },
-      "lastUpdated": "2026-02-21T20:00:00Z"
-    },
-    {
-      "team": "Leeds",
-      "league": "PL",
-      "baseElo": 1647.2391647401084,
-      "oddsAdjustment": 16.9,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0.7,
-      "msiLive": 1664.7925030217596,
-      "msiLiveRank": 29,
-      "injuries": null,
-      "news": {
-        "eventCount": 1,
-        "totalAdjustment": 0.7,
-        "topEvents": [
-          {
-            "type": "star_signing",
-            "label": "Star Signing",
-            "headline": "Leeds United considering move to sign Bundesliga midfielder",
-            "daysAgo": 12,
-            "decayedImpact": 1.2
-          }
-        ]
-      },
-      "nextFixture": {
-        "opponent": "Manchester City FC",
-        "date": "2026-12-02T19:30:00Z",
-        "marketWinProb": 0.25290322580645164,
-        "predictedWinProb": 0.15059287833141285,
-        "isHome": false
-      },
-      "lastUpdated": "2026-02-21T15:00:00Z"
+      "lastUpdated": "2026-02-23T20:00:00Z"
     },
     {
       "team": "Leeds United FC",
@@ -604,155 +585,287 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1659.9677398144618,
-      "msiLiveRank": 30,
+      "msiLiveRank": 29,
       "injuries": null,
       "news": null,
       "nextFixture": null,
       "lastUpdated": "2026-02-21T15:00:00Z"
     },
     {
-      "team": "Everton FC",
-      "league": "PL",
-      "baseElo": 1660.1770830638818,
-      "oddsAdjustment": -1.1,
+      "team": "Racing Club de Lens",
+      "league": "FL1",
+      "baseElo": 1670.8882485762786,
+      "oddsAdjustment": -12.4,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1659.0787583496867,
+      "msiLive": 1658.5082381972522,
+      "msiLiveRank": 30,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "Le Havre AC",
+        "date": "2026-12-05T19:45:00Z",
+        "marketWinProb": 0.8275434243176178,
+        "predictedWinProb": 0.837033169031573,
+        "isHome": true
+      },
+      "lastUpdated": "2026-02-21T16:00:00Z"
+    },
+    {
+      "team": "Bayer 04 Leverkusen",
+      "league": "BL1",
+      "baseElo": 1659.5203361813092,
+      "oddsAdjustment": -2.5,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1656.9809704915062,
       "msiLiveRank": 31,
       "injuries": null,
       "news": null,
       "nextFixture": {
-        "opponent": "Liverpool FC",
-        "date": "2026-11-29T12:00:00Z",
-        "marketWinProb": 0.2759526938239159,
-        "predictedWinProb": 0.43425131633023833,
+        "opponent": "Borussia Mönchengladbach",
+        "date": "2026-12-05T14:30:00Z",
+        "marketWinProb": 0.8652482269503546,
+        "predictedWinProb": 0.8339616243099978,
         "isHome": true
       },
-      "lastUpdated": "2026-02-23T20:00:00Z"
+      "lastUpdated": "2026-02-21T14:30:00Z"
     },
     {
-      "team": "VfB Stuttgart",
-      "league": "BL1",
-      "baseElo": 1657.3397676409984,
-      "oddsAdjustment": 0,
+      "team": "Leeds",
+      "league": "PL",
+      "baseElo": 1647.2391647401084,
+      "oddsAdjustment": 3.7,
       "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1657.3397676409984,
+      "newsAdjustment": 0.4,
+      "msiLive": 1651.3221046149947,
       "msiLiveRank": 32,
       "injuries": null,
-      "news": null,
-      "nextFixture": null,
-      "lastUpdated": "2026-02-22T18:30:00Z"
+      "news": {
+        "eventCount": 1,
+        "totalAdjustment": 0.4,
+        "topEvents": [
+          {
+            "type": "star_signing",
+            "label": "Star Signing",
+            "headline": "Leeds United considering move to sign Bundesliga midfielder",
+            "daysAgo": 13,
+            "decayedImpact": 0.7
+          }
+        ]
+      },
+      "nextFixture": {
+        "opponent": "Manchester City FC",
+        "date": "2026-12-02T19:30:00Z",
+        "marketWinProb": 0.25614489003880986,
+        "predictedWinProb": 0.15059287833141285,
+        "isHome": false
+      },
+      "lastUpdated": "2026-02-21T15:00:00Z"
     },
     {
       "team": "Fulham FC",
       "league": "PL",
       "baseElo": 1658.6513660203925,
-      "oddsAdjustment": -17,
+      "oddsAdjustment": -14.8,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1641.6743066373988,
+      "msiLive": 1643.8411568101872,
       "msiLiveRank": 33,
       "injuries": null,
       "news": null,
       "nextFixture": {
-        "opponent": "AFC Bournemouth",
-        "date": "2026-11-29T14:05:00Z",
-        "marketWinProb": 0.4605809128630705,
-        "predictedWinProb": 0.5188990753841367,
-        "isHome": true
-      },
-      "lastUpdated": "2026-02-22T14:00:00Z"
-    },
-    {
-      "team": "RB Leipzig",
-      "league": "BL1",
-      "baseElo": 1615.1688706304344,
-      "oddsAdjustment": 4.1,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1619.2919219691196,
-      "msiLiveRank": 34,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "SC Freiburg",
-        "date": "2026-11-29T14:30:00Z",
-        "marketWinProb": 0.5167336010709505,
-        "predictedWinProb": 0.4771986927631598,
+        "opponent": "Tottenham Hotspur FC",
+        "date": "2026-12-03T20:00:00Z",
+        "marketWinProb": 0.27248677248677244,
+        "predictedWinProb": 0.5691088148441383,
         "isHome": false
       },
-      "lastUpdated": "2026-02-21T17:30:00Z"
+      "lastUpdated": "2026-02-22T14:00:00Z"
     },
     {
       "team": "Olympique Lyonnais",
       "league": "FL1",
       "baseElo": 1630.6839791863042,
-      "oddsAdjustment": -13.8,
+      "oddsAdjustment": 0,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1616.9070103212587,
-      "msiLiveRank": 35,
+      "msiLive": 1630.6425680069103,
+      "msiLiveRank": 34,
       "injuries": null,
       "news": null,
       "nextFixture": {
-        "opponent": "AS Monaco FC",
-        "date": "2026-11-29T19:45:00Z",
-        "marketWinProb": 0.5662983425414364,
-        "predictedWinProb": 0.6890056856241794,
+        "opponent": "Olympique de Marseille",
+        "date": "2026-12-13T19:45:00Z",
+        "marketWinProb": 0.6118598382749326,
+        "predictedWinProb": 0.6122371890784833,
         "isHome": true
       },
       "lastUpdated": "2026-02-22T19:45:00Z"
     },
     {
+      "team": "RB Leipzig",
+      "league": "BL1",
+      "baseElo": 1615.1688706304344,
+      "oddsAdjustment": 0,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1615.2022171383533,
+      "msiLiveRank": 35,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "1. FC Köln",
+        "date": "2026-12-12T14:30:00Z",
+        "marketWinProb": 0.6632258064516129,
+        "predictedWinProb": 0.6629399120260023,
+        "isHome": false
+      },
+      "lastUpdated": "2026-02-21T17:30:00Z"
+    },
+    {
       "team": "Olympique de Marseille",
       "league": "FL1",
       "baseElo": 1616.342558617863,
-      "oddsAdjustment": -10.6,
+      "oddsAdjustment": -7.3,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1605.692840846965,
+      "msiLive": 1609.0690771824356,
       "msiLiveRank": 36,
       "injuries": null,
       "news": null,
       "nextFixture": {
-        "opponent": "AJ Auxerre",
-        "date": "2026-11-29T14:00:00Z",
-        "marketWinProb": 0.6515353805073432,
-        "predictedWinProb": 0.7095584151666499,
-        "isHome": false
+        "opponent": "OGC Nice",
+        "date": "2026-12-06T19:45:00Z",
+        "marketWinProb": 0.649867374005305,
+        "predictedWinProb": 0.7646430510583629,
+        "isHome": true
       },
       "lastUpdated": "2026-02-20T19:45:00Z"
+    },
+    {
+      "team": "Crystal Palace FC",
+      "league": "PL",
+      "baseElo": 1589.1047316173044,
+      "oddsAdjustment": 8.4,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1597.489544868428,
+      "msiLiveRank": 37,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "Chelsea FC",
+        "date": "2026-12-02T19:30:00Z",
+        "marketWinProb": 0.23954372623574147,
+        "predictedWinProb": 0.22663283002070783,
+        "isHome": false
+      },
+      "lastUpdated": "2026-02-22T14:00:00Z"
     },
     {
       "team": "Athletic Club",
       "league": "PD",
       "baseElo": 1599.1065701746022,
-      "oddsAdjustment": -2.9,
+      "oddsAdjustment": -2.7,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1596.1921568953342,
-      "msiLiveRank": 37,
+      "msiLive": 1596.4476262838866,
+      "msiLiveRank": 38,
       "injuries": null,
       "news": null,
       "nextFixture": {
         "opponent": "Real Madrid CF",
         "date": "2026-12-06T15:15:00Z",
-        "marketWinProb": 0.2605905006418486,
+        "marketWinProb": 0.2624839948783611,
         "predictedWinProb": 0.2827103337463789,
         "isHome": true
       },
       "lastUpdated": "2026-02-20T20:00:00Z"
     },
     {
+      "team": "RC Celta de Vigo",
+      "league": "PD",
+      "baseElo": 1598.2524370490262,
+      "oddsAdjustment": -12,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1586.288806669966,
+      "msiLiveRank": 39,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "FC Barcelona",
+        "date": "2026-12-05T20:00:00Z",
+        "marketWinProb": 0.0594059405940594,
+        "predictedWinProb": 0.13447638223583663,
+        "isHome": false
+      },
+      "lastUpdated": "2026-02-22T17:30:00Z"
+    },
+    {
+      "team": "CA Osasuna",
+      "league": "PD",
+      "baseElo": 1607.754313304748,
+      "oddsAdjustment": -21.7,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1586.0418049097507,
+      "msiLiveRank": 40,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "Elche CF",
+        "date": "2026-12-06T13:00:00Z",
+        "marketWinProb": 0.6226158038147139,
+        "predictedWinProb": 0.7713732238664066,
+        "isHome": true
+      },
+      "lastUpdated": "2026-02-21T17:30:00Z"
+    },
+    {
+      "team": "Sunderland AFC",
+      "league": "PL",
+      "baseElo": 1580.3430277903021,
+      "oddsAdjustment": 0,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1580.3430277903021,
+      "msiLiveRank": 41,
+      "injuries": null,
+      "news": null,
+      "nextFixture": null,
+      "lastUpdated": "2026-02-22T14:00:00Z"
+    },
+    {
+      "team": "Stade Rennais FC 1901",
+      "league": "FL1",
+      "baseElo": 1582.353157441051,
+      "oddsAdjustment": -3.6,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1578.7489250819178,
+      "msiLiveRank": 42,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "Stade Brestois 29",
+        "date": "2026-12-06T16:15:00Z",
+        "marketWinProb": 0.6550335570469799,
+        "predictedWinProb": 0.6492680700068514,
+        "isHome": true
+      },
+      "lastUpdated": "2026-02-22T14:00:00Z"
+    },
+    {
       "team": "SS Lazio",
       "league": "SA",
       "baseElo": 1564.4978267268154,
-      "oddsAdjustment": 29.7,
+      "oddsAdjustment": 14,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1594.2435905190428,
-      "msiLiveRank": 38,
+      "msiLive": 1578.4649188945546,
+      "msiLiveRank": 43,
       "injuries": null,
       "news": null,
       "nextFixture": {
@@ -765,190 +878,34 @@
       "lastUpdated": "2026-02-21T19:45:00Z"
     },
     {
-      "team": "Crystal Palace FC",
-      "league": "PL",
-      "baseElo": 1589.1047316173044,
-      "oddsAdjustment": 5,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1594.1231890935526,
-      "msiLiveRank": 39,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "Chelsea FC",
-        "date": "2026-12-02T19:30:00Z",
-        "marketWinProb": 0.26214833759590794,
-        "predictedWinProb": 0.22663283002070783,
-        "isHome": false
-      },
-      "lastUpdated": "2026-02-22T14:00:00Z"
-    },
-    {
-      "team": "CA Osasuna",
-      "league": "PD",
-      "baseElo": 1607.754313304748,
-      "oddsAdjustment": -17.5,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1590.2758434553607,
-      "msiLiveRank": 40,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "Valencia CF",
-        "date": "2026-11-29T13:00:00Z",
-        "marketWinProb": 0.37765205091937765,
-        "predictedWinProb": 0.5339508509678949,
-        "isHome": false
-      },
-      "lastUpdated": "2026-02-21T17:30:00Z"
-    },
-    {
-      "team": "RC Celta de Vigo",
-      "league": "PD",
-      "baseElo": 1598.2524370490262,
-      "oddsAdjustment": -8.6,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1589.6987489024934,
-      "msiLiveRank": 41,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "Villarreal CF",
-        "date": "2026-11-29T17:30:00Z",
-        "marketWinProb": 0.48756906077348067,
-        "predictedWinProb": 0.4162664936778002,
-        "isHome": true
-      },
-      "lastUpdated": "2026-02-22T17:30:00Z"
-    },
-    {
-      "team": "Stade Rennais FC 1901",
-      "league": "FL1",
-      "baseElo": 1582.353157441051,
-      "oddsAdjustment": -1.7,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1580.6843294972894,
-      "msiLiveRank": 42,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "Toulouse FC",
-        "date": "2026-11-29T16:15:00Z",
-        "marketWinProb": 0.43319838056680166,
-        "predictedWinProb": 0.5064309372690712,
-        "isHome": false
-      },
-      "lastUpdated": "2026-02-22T14:00:00Z"
-    },
-    {
-      "team": "Sunderland AFC",
-      "league": "PL",
-      "baseElo": 1580.3430277903021,
-      "oddsAdjustment": 0,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1580.3430277903021,
-      "msiLiveRank": 43,
-      "injuries": null,
-      "news": null,
-      "nextFixture": null,
-      "lastUpdated": "2026-02-22T14:00:00Z"
-    },
-    {
-      "team": "AS Monaco FC",
-      "league": "FL1",
-      "baseElo": 1557.495836627392,
-      "oddsAdjustment": 18.5,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1575.9611489679926,
-      "msiLiveRank": 44,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "Olympique Lyonnais",
-        "date": "2026-11-29T19:45:00Z",
-        "marketWinProb": 0.43370165745856354,
-        "predictedWinProb": 0.31099431437582054,
-        "isHome": false
-      },
-      "lastUpdated": "2026-02-21T16:00:00Z"
-    },
-    {
-      "team": "Cardiff",
-      "league": "PL",
-      "baseElo": 1573.9026749810205,
-      "oddsAdjustment": 0,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1573.9026749810205,
-      "msiLiveRank": 45,
-      "injuries": null,
-      "news": null,
-      "nextFixture": null,
-      "lastUpdated": "2019-05-12T15:00:00Z"
-    },
-    {
       "team": "Tottenham Hotspur FC",
       "league": "PL",
       "baseElo": 1545.3202849516715,
-      "oddsAdjustment": 27.9,
+      "oddsAdjustment": 33.1,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1573.1863789901352,
-      "msiLiveRank": 46,
+      "msiLive": 1578.375771103433,
+      "msiLiveRank": 44,
       "injuries": null,
       "news": null,
       "nextFixture": {
         "opponent": "Fulham FC",
         "date": "2026-12-03T20:00:00Z",
-        "marketWinProb": 0.6880856760374833,
+        "marketWinProb": 0.7275132275132276,
         "predictedWinProb": 0.43089118515586167,
         "isHome": true
       },
       "lastUpdated": "2026-02-22T16:30:00Z"
     },
     {
-      "team": "Nottingham Forest FC",
-      "league": "PL",
-      "baseElo": 1572.086492807568,
-      "oddsAdjustment": 0,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1572.086492807568,
-      "msiLiveRank": 47,
-      "injuries": null,
-      "news": null,
-      "nextFixture": null,
-      "lastUpdated": "2026-02-22T14:00:00Z"
-    },
-    {
-      "team": "Stoke City FC",
-      "league": "PL",
-      "baseElo": 1570.1521172121663,
-      "oddsAdjustment": 0,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1570.1521172121663,
-      "msiLiveRank": 48,
-      "injuries": null,
-      "news": null,
-      "nextFixture": null,
-      "lastUpdated": "2018-05-13T15:00:00Z"
-    },
-    {
       "team": "RC Strasbourg Alsace",
       "league": "FL1",
       "baseElo": 1573.2279616096434,
-      "oddsAdjustment": -4.2,
+      "oddsAdjustment": 2.7,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1568.9903242314476,
-      "msiLiveRank": 49,
+      "msiLive": 1575.949982522535,
+      "msiLiveRank": 45,
       "injuries": null,
       "news": null,
       "nextFixture": {
@@ -961,6 +918,134 @@
       "lastUpdated": "2026-02-22T19:45:00Z"
     },
     {
+      "team": "Nottingham Forest FC",
+      "league": "PL",
+      "baseElo": 1572.086492807568,
+      "oddsAdjustment": 2.8,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1574.88131856652,
+      "msiLiveRank": 46,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "Brighton & Hove Albion FC",
+        "date": "2026-12-05T17:30:00Z",
+        "marketWinProb": 0.4526748971193415,
+        "predictedWinProb": 0.42626065510911204,
+        "isHome": true
+      },
+      "lastUpdated": "2026-02-22T14:00:00Z"
+    },
+    {
+      "team": "ACF Fiorentina",
+      "league": "SA",
+      "baseElo": 1553.5682843819816,
+      "oddsAdjustment": 20.9,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1574.508607458518,
+      "msiLiveRank": 47,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "Cagliari Calcio",
+        "date": "2026-12-07T19:45:00Z",
+        "marketWinProb": 0.7535853976531943,
+        "predictedWinProb": 0.6961258613284304,
+        "isHome": true
+      },
+      "lastUpdated": "2026-02-23T17:30:00Z"
+    },
+    {
+      "team": "Cardiff",
+      "league": "PL",
+      "baseElo": 1573.9026749810205,
+      "oddsAdjustment": 0,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1573.9026749810205,
+      "msiLiveRank": 48,
+      "injuries": null,
+      "news": null,
+      "nextFixture": null,
+      "lastUpdated": "2019-05-12T15:00:00Z"
+    },
+    {
+      "team": "AS Monaco FC",
+      "league": "FL1",
+      "baseElo": 1557.495836627392,
+      "oddsAdjustment": 15.9,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1573.3481434797238,
+      "msiLiveRank": 49,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "Angers SCO",
+        "date": "2026-12-05T19:45:00Z",
+        "marketWinProb": 0.8763505402160865,
+        "predictedWinProb": 0.7395549958309783,
+        "isHome": true
+      },
+      "lastUpdated": "2026-02-21T16:00:00Z"
+    },
+    {
+      "team": "Real Sociedad de Fútbol",
+      "league": "PD",
+      "baseElo": 1568.0046286385227,
+      "oddsAdjustment": 4.4,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1572.4074250815904,
+      "msiLiveRank": 50,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "Real Madrid CF",
+        "date": "2026-12-02T18:00:00Z",
+        "marketWinProb": 0.2017220172201722,
+        "predictedWinProb": 0.24785334468078635,
+        "isHome": true
+      },
+      "lastUpdated": "2026-02-21T15:00:00Z"
+    },
+    {
+      "team": "Lille OSC",
+      "league": "FL1",
+      "baseElo": 1566.8491408416603,
+      "oddsAdjustment": 5,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1571.830505798601,
+      "msiLiveRank": 51,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "AJ Auxerre",
+        "date": "2026-12-05T16:15:00Z",
+        "marketWinProb": 0.7821011673151751,
+        "predictedWinProb": 0.795218521593293,
+        "isHome": true
+      },
+      "lastUpdated": "2026-02-22T16:15:00Z"
+    },
+    {
+      "team": "Stoke City FC",
+      "league": "PL",
+      "baseElo": 1570.1521172121663,
+      "oddsAdjustment": 0,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1570.1521172121663,
+      "msiLiveRank": 52,
+      "injuries": null,
+      "news": null,
+      "nextFixture": null,
+      "lastUpdated": "2018-05-13T15:00:00Z"
+    },
+    {
       "team": "Hull",
       "league": "PL",
       "baseElo": 1567.6418552651062,
@@ -968,31 +1053,11 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1567.6418552651062,
-      "msiLiveRank": 50,
+      "msiLiveRank": 53,
       "injuries": null,
       "news": null,
       "nextFixture": null,
       "lastUpdated": "2017-05-21T15:00:00Z"
-    },
-    {
-      "team": "Lille OSC",
-      "league": "FL1",
-      "baseElo": 1566.8491408416603,
-      "oddsAdjustment": 0.4,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1567.2027214397247,
-      "msiLiveRank": 51,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "AJ Auxerre",
-        "date": "2026-12-05T16:15:00Z",
-        "marketWinProb": 0.7974193548387096,
-        "predictedWinProb": 0.795218521593293,
-        "isHome": true
-      },
-      "lastUpdated": "2026-02-22T16:15:00Z"
     },
     {
       "team": "Swansea City AFC",
@@ -1002,50 +1067,24 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1566.7494718747303,
-      "msiLiveRank": 52,
+      "msiLiveRank": 54,
       "injuries": null,
       "news": null,
       "nextFixture": null,
       "lastUpdated": "2018-05-13T15:00:00Z"
     },
     {
-      "team": "Real Sociedad de Fútbol",
-      "league": "PD",
-      "baseElo": 1568.0046286385227,
-      "oddsAdjustment": -2.5,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1565.5178845125129,
-      "msiLiveRank": 53,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "Sevilla FC",
-        "date": "2026-11-29T20:00:00Z",
-        "marketWinProb": 0.6097560975609756,
-        "predictedWinProb": 0.7026279920598666,
-        "isHome": true
-      },
-      "lastUpdated": "2026-02-21T15:00:00Z"
-    },
-    {
       "team": "SC Freiburg",
       "league": "BL1",
       "baseElo": 1566.0238384485638,
-      "oddsAdjustment": -4.1,
+      "oddsAdjustment": 0,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1561.9007871098786,
-      "msiLiveRank": 54,
+      "msiLive": 1566.0238384485638,
+      "msiLiveRank": 55,
       "injuries": null,
       "news": null,
-      "nextFixture": {
-        "opponent": "RB Leipzig",
-        "date": "2026-11-29T14:30:00Z",
-        "marketWinProb": 0.4832663989290495,
-        "predictedWinProb": 0.5228013072368402,
-        "isHome": true
-      },
+      "nextFixture": null,
       "lastUpdated": "2026-02-22T14:30:00Z"
     },
     {
@@ -1056,31 +1095,11 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1561.7874077350393,
-      "msiLiveRank": 55,
+      "msiLiveRank": 56,
       "injuries": null,
       "news": null,
       "nextFixture": null,
       "lastUpdated": "2026-02-21T17:30:00Z"
-    },
-    {
-      "team": "ACF Fiorentina",
-      "league": "SA",
-      "baseElo": 1553.5682843819816,
-      "oddsAdjustment": 7.4,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1560.9739297532224,
-      "msiLiveRank": 56,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "Udinese Calcio",
-        "date": "2026-11-29T11:30:00Z",
-        "marketWinProb": 0.5865384615384616,
-        "predictedWinProb": 0.5206249000353352,
-        "isHome": false
-      },
-      "lastUpdated": "2026-02-23T17:30:00Z"
     },
     {
       "team": "Middlesbrough",
@@ -1097,44 +1116,44 @@
       "lastUpdated": "2017-05-21T15:00:00Z"
     },
     {
-      "team": "US Sassuolo Calcio",
-      "league": "SA",
-      "baseElo": 1560.017556999847,
-      "oddsAdjustment": -14.8,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1545.1899756482658,
-      "msiLiveRank": 58,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "SSC Napoli",
-        "date": "2026-11-29T14:00:00Z",
-        "marketWinProb": 0.2834850455136541,
-        "predictedWinProb": 0.34137753743849175,
-        "isHome": true
-      },
-      "lastUpdated": "2026-02-20T19:45:00Z"
-    },
-    {
       "team": "Eintracht Frankfurt",
       "league": "BL1",
       "baseElo": 1565.4464989512198,
-      "oddsAdjustment": -20.5,
+      "oddsAdjustment": -13.4,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1544.9522549890207,
-      "msiLiveRank": 59,
+      "msiLive": 1552.0361562740738,
+      "msiLiveRank": 58,
       "injuries": null,
       "news": null,
       "nextFixture": {
         "opponent": "SV Werder Bremen",
         "date": "2026-12-05T17:30:00Z",
-        "marketWinProb": 0.5965834428383706,
+        "marketWinProb": 0.5949868073878628,
         "predictedWinProb": 0.7645421295503366,
         "isHome": true
       },
       "lastUpdated": "2026-02-21T14:30:00Z"
+    },
+    {
+      "team": "US Sassuolo Calcio",
+      "league": "SA",
+      "baseElo": 1560.017556999847,
+      "oddsAdjustment": -13.1,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1546.8843674877714,
+      "msiLiveRank": 59,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "Venezia FC",
+        "date": "2026-12-07T17:30:00Z",
+        "marketWinProb": 0.41496598639455784,
+        "predictedWinProb": 0.6268905730370525,
+        "isHome": false
+      },
+      "lastUpdated": "2026-02-20T19:45:00Z"
     },
     {
       "team": "West Bromwich Albion FC",
@@ -1154,77 +1173,37 @@
       "team": "Stade Brestois 29",
       "league": "FL1",
       "baseElo": 1540.3736612750722,
-      "oddsAdjustment": -4.3,
+      "oddsAdjustment": -0.7,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1536.0363237805427,
+      "msiLive": 1539.711383779684,
       "msiLiveRank": 61,
       "injuries": null,
       "news": null,
       "nextFixture": {
         "opponent": "Stade Rennais FC 1901",
         "date": "2026-12-06T16:15:00Z",
-        "marketWinProb": 0.31382978723404253,
+        "marketWinProb": 0.34496644295302015,
         "predictedWinProb": 0.35073192999314867,
         "isHome": false
       },
       "lastUpdated": "2026-02-20T19:45:00Z"
     },
     {
-      "team": "Valencia CF",
-      "league": "PD",
-      "baseElo": 1519.1264878381219,
-      "oddsAdjustment": 7,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1526.142083367785,
-      "msiLiveRank": 62,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "CA Osasuna",
-        "date": "2026-11-29T13:00:00Z",
-        "marketWinProb": 0.6223479490806223,
-        "predictedWinProb": 0.46604914903210515,
-        "isHome": true
-      },
-      "lastUpdated": "2026-02-22T20:00:00Z"
-    },
-    {
-      "team": "Parma Calcio 1913",
-      "league": "SA",
-      "baseElo": 1544.165954326788,
-      "oddsAdjustment": -18.4,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1525.7777466934888,
-      "msiLiveRank": 63,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "AC Milan",
-        "date": "2026-12-06T19:45:00Z",
-        "marketWinProb": 0.09619952494061758,
-        "predictedWinProb": 0.17733468116308435,
-        "isHome": false
-      },
-      "lastUpdated": "2026-02-22T17:00:00Z"
-    },
-    {
       "team": "Bologna FC 1909",
       "league": "SA",
       "baseElo": 1528.1019694694792,
-      "oddsAdjustment": -3,
+      "oddsAdjustment": -1.8,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1525.0935492584647,
-      "msiLiveRank": 64,
+      "msiLive": 1526.2724739184353,
+      "msiLiveRank": 62,
       "injuries": null,
       "news": null,
       "nextFixture": {
         "opponent": "AS Roma",
         "date": "2026-12-04T19:45:00Z",
-        "marketWinProb": 0.3041168658698539,
+        "marketWinProb": 0.2802631578947368,
         "predictedWinProb": 0.3290870064606852,
         "isHome": true
       },
@@ -1234,58 +1213,78 @@
       "team": "RCD Espanyol de Barcelona",
       "league": "PD",
       "baseElo": 1519.8771586508728,
-      "oddsAdjustment": 4.8,
+      "oddsAdjustment": 3.5,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1524.6284513259063,
-      "msiLiveRank": 65,
+      "msiLive": 1523.3868501865632,
+      "msiLiveRank": 63,
       "injuries": null,
       "news": null,
       "nextFixture": {
         "opponent": "Getafe CF",
         "date": "2026-11-30T20:00:00Z",
-        "marketWinProb": 0.6714082503556188,
+        "marketWinProb": 0.6864406779661018,
         "predictedWinProb": 0.6300016005913882,
         "isHome": true
       },
       "lastUpdated": "2026-02-21T20:00:00Z"
     },
     {
-      "team": "FC Lorient",
-      "league": "FL1",
-      "baseElo": 1517.6450263007466,
-      "oddsAdjustment": 4.2,
+      "team": "Parma Calcio 1913",
+      "league": "SA",
+      "baseElo": 1544.165954326788,
+      "oddsAdjustment": -26.8,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1521.8826636789424,
-      "msiLiveRank": 66,
+      "msiLive": 1517.3167677590563,
+      "msiLiveRank": 64,
       "injuries": null,
       "news": null,
       "nextFixture": {
-        "opponent": "RC Strasbourg Alsace",
-        "date": "2026-12-05T19:45:00Z",
-        "marketWinProb": 0.37016574585635365,
-        "predictedWinProb": 0.33311470415714173,
+        "opponent": "AC Milan",
+        "date": "2026-12-06T19:45:00Z",
+        "marketWinProb": 0.09305064782096585,
+        "predictedWinProb": 0.17733468116308435,
         "isHome": false
       },
-      "lastUpdated": "2026-02-22T16:15:00Z"
+      "lastUpdated": "2026-02-22T17:00:00Z"
+    },
+    {
+      "team": "Valencia CF",
+      "league": "PD",
+      "baseElo": 1519.1264878381219,
+      "oddsAdjustment": -2.5,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1516.6627394204136,
+      "msiLiveRank": 65,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "Getafe CF",
+        "date": "2026-12-06T17:30:00Z",
+        "marketWinProb": 0.42189781021897804,
+        "predictedWinProb": 0.44511266000061595,
+        "isHome": false
+      },
+      "lastUpdated": "2026-02-22T20:00:00Z"
     },
     {
       "team": "Toulouse FC",
       "league": "FL1",
       "baseElo": 1512.8842380912445,
-      "oddsAdjustment": 2.8,
+      "oddsAdjustment": 1.5,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1515.7131205587166,
-      "msiLiveRank": 67,
+      "msiLive": 1514.3850533208704,
+      "msiLiveRank": 66,
       "injuries": null,
       "news": null,
       "nextFixture": {
-        "opponent": "Stade Rennais FC 1901",
-        "date": "2026-11-29T16:15:00Z",
-        "marketWinProb": 0.5668016194331984,
-        "predictedWinProb": 0.4935690627309287,
+        "opponent": "Paris Saint-Germain FC",
+        "date": "2026-12-04T19:45:00Z",
+        "marketWinProb": 0.2082294264339152,
+        "predictedWinProb": 0.22258401188299987,
         "isHome": true
       },
       "lastUpdated": "2026-02-21T18:00:00Z"
@@ -1298,47 +1297,47 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1513.7812207780873,
-      "msiLiveRank": 68,
+      "msiLiveRank": 67,
       "injuries": null,
       "news": null,
       "nextFixture": null,
       "lastUpdated": "2019-05-12T15:00:00Z"
     },
     {
-      "team": "Hamburger SV",
-      "league": "BL1",
-      "baseElo": 1499.5002226469658,
-      "oddsAdjustment": 7.4,
+      "team": "FC Lorient",
+      "league": "FL1",
+      "baseElo": 1517.6450263007466,
+      "oddsAdjustment": -3.9,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1506.8608433793786,
-      "msiLiveRank": 69,
+      "msiLive": 1513.7568465639772,
+      "msiLiveRank": 68,
       "injuries": null,
       "news": null,
       "nextFixture": {
-        "opponent": "1. FC Union Berlin",
-        "date": "2026-12-05T14:30:00Z",
-        "marketWinProb": 0.4774281805745554,
-        "predictedWinProb": 0.40785907481887107,
+        "opponent": "RC Strasbourg Alsace",
+        "date": "2026-12-05T19:45:00Z",
+        "marketWinProb": 0.37016574585635365,
+        "predictedWinProb": 0.33311470415714173,
         "isHome": false
       },
-      "lastUpdated": "2026-02-20T19:30:00Z"
+      "lastUpdated": "2026-02-22T16:15:00Z"
     },
     {
       "team": "Rayo Vallecano de Madrid",
       "league": "PD",
       "baseElo": 1505.122820795343,
-      "oddsAdjustment": 1.3,
+      "oddsAdjustment": 8,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1506.4214663739303,
-      "msiLiveRank": 70,
+      "msiLive": 1513.1239376241406,
+      "msiLiveRank": 69,
       "injuries": null,
       "news": null,
       "nextFixture": {
         "opponent": "Levante UD",
         "date": "2026-12-05T15:15:00Z",
-        "marketWinProb": 0.6932270916334662,
+        "marketWinProb": 0.6945551128818062,
         "predictedWinProb": 0.6825276934210611,
         "isHome": true
       },
@@ -1352,10 +1351,90 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1505.913815126795,
-      "msiLiveRank": 71,
+      "msiLiveRank": 70,
       "injuries": null,
       "news": null,
       "nextFixture": null,
+      "lastUpdated": "2026-02-20T19:30:00Z"
+    },
+    {
+      "team": "Genoa CFC",
+      "league": "SA",
+      "baseElo": 1496.0995476550913,
+      "oddsAdjustment": 6.4,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1502.5460124052959,
+      "msiLiveRank": 71,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "Torino FC",
+        "date": "2026-12-06T11:30:00Z",
+        "marketWinProb": 0.5988620199146515,
+        "predictedWinProb": 0.6657608481778814,
+        "isHome": true
+      },
+      "lastUpdated": "2026-02-22T11:30:00Z"
+    },
+    {
+      "team": "FC Augsburg",
+      "league": "BL1",
+      "baseElo": 1497.9966585627335,
+      "oddsAdjustment": 3.2,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1501.2231900351192,
+      "msiLiveRank": 72,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "1. FC Köln",
+        "date": "2026-12-05T14:30:00Z",
+        "marketWinProb": 0.593915343915344,
+        "predictedWinProb": 0.679236617649556,
+        "isHome": true
+      },
+      "lastUpdated": "2026-02-21T14:30:00Z"
+    },
+    {
+      "team": "Sevilla FC",
+      "league": "PD",
+      "baseElo": 1483.6344836947828,
+      "oddsAdjustment": 16.5,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1500.1780683063064,
+      "msiLiveRank": 73,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "Elche CF",
+        "date": "2026-12-11T20:00:00Z",
+        "marketWinProb": 0.5958333333333333,
+        "predictedWinProb": 0.4386236278438269,
+        "isHome": false
+      },
+      "lastUpdated": "2026-02-22T13:00:00Z"
+    },
+    {
+      "team": "Hamburger SV",
+      "league": "BL1",
+      "baseElo": 1499.5002226469658,
+      "oddsAdjustment": -0.6,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1498.914835924471,
+      "msiLiveRank": 74,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "1. FC Union Berlin",
+        "date": "2026-12-05T14:30:00Z",
+        "marketWinProb": 0.4787379972565158,
+        "predictedWinProb": 0.40785907481887107,
+        "isHome": false
+      },
       "lastUpdated": "2026-02-20T19:30:00Z"
     },
     {
@@ -1366,87 +1445,27 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1496.8260438440943,
-      "msiLiveRank": 72,
+      "msiLiveRank": 75,
       "injuries": null,
       "news": null,
       "nextFixture": null,
       "lastUpdated": "2026-02-23T20:00:00Z"
     },
     {
-      "team": "Sevilla FC",
-      "league": "PD",
-      "baseElo": 1483.6344836947828,
-      "oddsAdjustment": 10.8,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1494.410803875377,
-      "msiLiveRank": 73,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "Real Sociedad de Fútbol",
-        "date": "2026-11-29T20:00:00Z",
-        "marketWinProb": 0.39024390243902435,
-        "predictedWinProb": 0.2973720079401334,
-        "isHome": false
-      },
-      "lastUpdated": "2026-02-22T13:00:00Z"
-    },
-    {
-      "team": "1. FC Union Berlin",
-      "league": "BL1",
-      "baseElo": 1499.2662019107295,
-      "oddsAdjustment": -7.4,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1491.9055811783167,
-      "msiLiveRank": 74,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "Hamburger SV",
-        "date": "2026-12-05T14:30:00Z",
-        "marketWinProb": 0.5225718194254446,
-        "predictedWinProb": 0.5921409251811289,
-        "isHome": true
-      },
-      "lastUpdated": "2026-02-21T14:30:00Z"
-    },
-    {
-      "team": "Getafe CF",
-      "league": "PD",
-      "baseElo": 1492.4204356543194,
-      "oddsAdjustment": -1.1,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1491.3095231507848,
-      "msiLiveRank": 75,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "RCD Espanyol de Barcelona",
-        "date": "2026-11-30T20:00:00Z",
-        "marketWinProb": 0.32859174964438126,
-        "predictedWinProb": 0.3699983994086118,
-        "isHome": false
-      },
-      "lastUpdated": "2026-02-22T13:00:00Z"
-    },
-    {
       "team": "OGC Nice",
       "league": "FL1",
       "baseElo": 1476.6498703527343,
-      "oddsAdjustment": 14.3,
+      "oddsAdjustment": 18.8,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1490.9803033452554,
+      "msiLive": 1495.4380953362722,
       "msiLiveRank": 76,
       "injuries": null,
       "news": null,
       "nextFixture": {
         "opponent": "Olympique de Marseille",
         "date": "2026-12-06T19:45:00Z",
-        "marketWinProb": 0.3478835978835979,
+        "marketWinProb": 0.35013262599469497,
         "predictedWinProb": 0.23535694894163697,
         "isHome": false
       },
@@ -1467,44 +1486,44 @@
       "lastUpdated": "2016-05-15T15:00:00Z"
     },
     {
-      "team": "Genoa CFC",
-      "league": "SA",
-      "baseElo": 1496.0995476550913,
-      "oddsAdjustment": -7.6,
+      "team": "1. FC Union Berlin",
+      "league": "BL1",
+      "baseElo": 1499.2662019107295,
+      "oddsAdjustment": -8.8,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1488.493631402741,
+      "msiLive": 1490.4380541473583,
       "msiLiveRank": 78,
       "injuries": null,
       "news": null,
       "nextFixture": {
-        "opponent": "Torino FC",
-        "date": "2026-12-06T11:30:00Z",
-        "marketWinProb": 0.5980113636363636,
-        "predictedWinProb": 0.6657608481778814,
+        "opponent": "Hamburger SV",
+        "date": "2026-12-05T14:30:00Z",
+        "marketWinProb": 0.5212620027434842,
+        "predictedWinProb": 0.5921409251811289,
         "isHome": true
       },
-      "lastUpdated": "2026-02-22T11:30:00Z"
+      "lastUpdated": "2026-02-21T14:30:00Z"
     },
     {
-      "team": "FC Augsburg",
-      "league": "BL1",
-      "baseElo": 1497.9966585627335,
-      "oddsAdjustment": -10.3,
+      "team": "Getafe CF",
+      "league": "PD",
+      "baseElo": 1492.4204356543194,
+      "oddsAdjustment": -4.4,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1487.698805199137,
+      "msiLive": 1488.0088298820542,
       "msiLiveRank": 79,
       "injuries": null,
       "news": null,
       "nextFixture": {
-        "opponent": "1. FC Köln",
-        "date": "2026-12-05T14:30:00Z",
-        "marketWinProb": 0.5878467635402906,
-        "predictedWinProb": 0.679236617649556,
-        "isHome": true
+        "opponent": "RCD Espanyol de Barcelona",
+        "date": "2026-11-30T20:00:00Z",
+        "marketWinProb": 0.3135593220338983,
+        "predictedWinProb": 0.3699983994086118,
+        "isHome": false
       },
-      "lastUpdated": "2026-02-21T14:30:00Z"
+      "lastUpdated": "2026-02-22T13:00:00Z"
     },
     {
       "team": "Real Sporting de Gijón",
@@ -1577,26 +1596,6 @@
       "lastUpdated": "2026-02-23T20:00:00Z"
     },
     {
-      "team": "Elche CF",
-      "league": "PD",
-      "baseElo": 1461.4993264920793,
-      "oddsAdjustment": 18.4,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1479.8956074635632,
-      "msiLiveRank": 85,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "CA Osasuna",
-        "date": "2026-12-06T13:00:00Z",
-        "marketWinProb": 0.37517053206002726,
-        "predictedWinProb": 0.2286267761335934,
-        "isHome": false
-      },
-      "lastUpdated": "2026-02-20T20:00:00Z"
-    },
-    {
       "team": "Luton Town FC",
       "league": "PL",
       "baseElo": 1479.7135476230344,
@@ -1604,7 +1603,7 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1479.7135476230344,
-      "msiLiveRank": 86,
+      "msiLiveRank": 85,
       "injuries": null,
       "news": null,
       "nextFixture": null,
@@ -1618,11 +1617,31 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1479.2588320161585,
-      "msiLiveRank": 87,
+      "msiLiveRank": 86,
       "injuries": null,
       "news": null,
       "nextFixture": null,
       "lastUpdated": "2017-05-20T15:00:00Z"
+    },
+    {
+      "team": "Udinese Calcio",
+      "league": "SA",
+      "baseElo": 1474.2284989798184,
+      "oddsAdjustment": 3.1,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1477.360661743765,
+      "msiLiveRank": 87,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "Juventus FC",
+        "date": "2026-12-06T17:00:00Z",
+        "marketWinProb": 0.1616161616161616,
+        "predictedWinProb": 0.14598397863182222,
+        "isHome": false
+      },
+      "lastUpdated": "2026-02-23T19:45:00Z"
     },
     {
       "team": "Watford FC",
@@ -1684,41 +1703,21 @@
       "team": "Cagliari Calcio",
       "league": "SA",
       "baseElo": 1474.570673418508,
-      "oddsAdjustment": -2.1,
+      "oddsAdjustment": -6.7,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1472.4801657604646,
+      "msiLive": 1467.9152118088625,
       "msiLiveRank": 92,
       "injuries": null,
       "news": null,
       "nextFixture": {
         "opponent": "AC Milan",
         "date": "2026-11-30T19:45:00Z",
-        "marketWinProb": 0.26,
+        "marketWinProb": 0.2660427807486631,
         "predictedWinProb": 0.2338329702252848,
         "isHome": true
       },
       "lastUpdated": "2026-02-21T19:45:00Z"
-    },
-    {
-      "team": "Udinese Calcio",
-      "league": "SA",
-      "baseElo": 1474.2284989798184,
-      "oddsAdjustment": -3.5,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1470.7728497375779,
-      "msiLiveRank": 93,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "ACF Fiorentina",
-        "date": "2026-11-29T11:30:00Z",
-        "marketWinProb": 0.41346153846153844,
-        "predictedWinProb": 0.4793750999646648,
-        "isHome": true
-      },
-      "lastUpdated": "2026-02-23T19:45:00Z"
     },
     {
       "team": "Fortuna Dusseldorf",
@@ -1728,7 +1727,7 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1465.9915636104015,
-      "msiLiveRank": 94,
+      "msiLiveRank": 93,
       "injuries": null,
       "news": null,
       "nextFixture": null,
@@ -1738,11 +1737,11 @@
       "team": "FC Schalke 04",
       "league": "BL1",
       "baseElo": 1451.493192838945,
-      "oddsAdjustment": 14.2,
+      "oddsAdjustment": 11.4,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1465.7068616423,
-      "msiLiveRank": 95,
+      "msiLive": 1462.9341173181708,
+      "msiLiveRank": 94,
       "injuries": null,
       "news": null,
       "nextFixture": {
@@ -1755,6 +1754,46 @@
       "lastUpdated": "2023-05-27T15:00:00Z"
     },
     {
+      "team": "Elche CF",
+      "league": "PD",
+      "baseElo": 1461.4993264920793,
+      "oddsAdjustment": 1,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1462.5485652671057,
+      "msiLiveRank": 95,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "CA Osasuna",
+        "date": "2026-12-06T13:00:00Z",
+        "marketWinProb": 0.3773841961852861,
+        "predictedWinProb": 0.2286267761335934,
+        "isHome": false
+      },
+      "lastUpdated": "2026-02-20T20:00:00Z"
+    },
+    {
+      "team": "Paris FC",
+      "league": "FL1",
+      "baseElo": 1431.8635887569767,
+      "oddsAdjustment": 29.4,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1461.2618176093106,
+      "msiLiveRank": 96,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "Paris Saint-Germain FC",
+        "date": "2026-12-12T16:15:00Z",
+        "marketWinProb": 0.20797011207970112,
+        "predictedWinProb": 0.0783193948902352,
+        "isHome": false
+      },
+      "lastUpdated": "2026-02-21T18:00:00Z"
+    },
+    {
       "team": "SD Eibar",
       "league": "PD",
       "baseElo": 1460.7523638090372,
@@ -1762,7 +1801,7 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1460.7523638090372,
-      "msiLiveRank": 96,
+      "msiLiveRank": 97,
       "injuries": null,
       "news": null,
       "nextFixture": null,
@@ -1776,7 +1815,7 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1458.0944515521417,
-      "msiLiveRank": 97,
+      "msiLiveRank": 98,
       "injuries": null,
       "news": null,
       "nextFixture": null,
@@ -1790,27 +1829,47 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1457.5933833691913,
-      "msiLiveRank": 98,
+      "msiLiveRank": 99,
       "injuries": null,
       "news": null,
       "nextFixture": null,
       "lastUpdated": "2018-05-19T15:00:00Z"
     },
     {
+      "team": "Torino FC",
+      "league": "SA",
+      "baseElo": 1441.395175181537,
+      "oddsAdjustment": 15.7,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1457.0922394029235,
+      "msiLiveRank": 100,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "Genoa CFC",
+        "date": "2026-12-06T11:30:00Z",
+        "marketWinProb": 0.4011379800853485,
+        "predictedWinProb": 0.33423915182211866,
+        "isHome": false
+      },
+      "lastUpdated": "2026-02-22T11:30:00Z"
+    },
+    {
       "team": "US Lecce",
       "league": "SA",
       "baseElo": 1447.795769014424,
-      "oddsAdjustment": 8.3,
+      "oddsAdjustment": 6.6,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1456.1114018425797,
-      "msiLiveRank": 99,
+      "msiLive": 1454.395524273936,
+      "msiLiveRank": 101,
       "injuries": null,
       "news": null,
       "nextFixture": {
         "opponent": "Atalanta BC",
         "date": "2026-11-30T17:30:00Z",
-        "marketWinProb": 0.3156498673740053,
+        "marketWinProb": 0.3086092715231788,
         "predictedWinProb": 0.23484328544998365,
         "isHome": true
       },
@@ -1820,17 +1879,17 @@
       "team": "Le Havre AC",
       "league": "FL1",
       "baseElo": 1451.630869503129,
-      "oddsAdjustment": 3.3,
+      "oddsAdjustment": 1.8,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1454.897634324613,
-      "msiLiveRank": 100,
+      "msiLive": 1453.402814344354,
+      "msiLiveRank": 102,
       "injuries": null,
       "news": null,
       "nextFixture": {
         "opponent": "Racing Club de Lens",
         "date": "2026-12-05T19:45:00Z",
-        "marketWinProb": 0.18079800498753115,
+        "marketWinProb": 0.17245657568238215,
         "predictedWinProb": 0.16296683096842704,
         "isHome": false
       },
@@ -1844,31 +1903,11 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1449.1816205303114,
-      "msiLiveRank": 101,
+      "msiLiveRank": 103,
       "injuries": null,
       "news": null,
       "nextFixture": null,
       "lastUpdated": "2016-05-14T15:00:00Z"
-    },
-    {
-      "team": "Torino FC",
-      "league": "SA",
-      "baseElo": 1441.395175181537,
-      "oddsAdjustment": 7.6,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1449.0010914338875,
-      "msiLiveRank": 102,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "Genoa CFC",
-        "date": "2026-12-06T11:30:00Z",
-        "marketWinProb": 0.40198863636363635,
-        "predictedWinProb": 0.33423915182211866,
-        "isHome": false
-      },
-      "lastUpdated": "2026-02-22T11:30:00Z"
     },
     {
       "team": "Bielefeld",
@@ -1878,7 +1917,7 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1448.3219847273442,
-      "msiLiveRank": 103,
+      "msiLiveRank": 104,
       "injuries": null,
       "news": null,
       "nextFixture": null,
@@ -1892,31 +1931,11 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1446.7370333870126,
-      "msiLiveRank": 104,
+      "msiLiveRank": 105,
       "injuries": null,
       "news": null,
       "nextFixture": null,
       "lastUpdated": "2017-05-28T15:00:00Z"
-    },
-    {
-      "team": "SV Werder Bremen",
-      "league": "BL1",
-      "baseElo": 1425.851214917926,
-      "oddsAdjustment": 20.5,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1446.345458880125,
-      "msiLiveRank": 105,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "Eintracht Frankfurt",
-        "date": "2026-12-05T17:30:00Z",
-        "marketWinProb": 0.40341655716162944,
-        "predictedWinProb": 0.23545787044966335,
-        "isHome": false
-      },
-      "lastUpdated": "2026-02-22T16:30:00Z"
     },
     {
       "team": "SC Bastia",
@@ -1947,6 +1966,26 @@
       "lastUpdated": "2017-05-20T15:00:00Z"
     },
     {
+      "team": "Borussia Mönchengladbach",
+      "league": "BL1",
+      "baseElo": 1444.1453000187364,
+      "oddsAdjustment": -0.1,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1444.022082205944,
+      "msiLiveRank": 108,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "Bayer 04 Leverkusen",
+        "date": "2026-12-05T14:30:00Z",
+        "marketWinProb": 0.1347517730496454,
+        "predictedWinProb": 0.16603837569000218,
+        "isHome": false
+      },
+      "lastUpdated": "2026-02-22T14:30:00Z"
+    },
+    {
       "team": "Leicester City FC",
       "league": "PL",
       "baseElo": 1443.176790869612,
@@ -1954,31 +1993,11 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1443.176790869612,
-      "msiLiveRank": 108,
+      "msiLiveRank": 109,
       "injuries": null,
       "news": null,
       "nextFixture": null,
       "lastUpdated": "2025-05-25T15:00:00Z"
-    },
-    {
-      "team": "1. FC Köln",
-      "league": "BL1",
-      "baseElo": 1432.6621360204288,
-      "oddsAdjustment": 10.3,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1442.9599893840252,
-      "msiLiveRank": 109,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "FC Augsburg",
-        "date": "2026-12-05T14:30:00Z",
-        "marketWinProb": 0.41215323645970936,
-        "predictedWinProb": 0.320763382350444,
-        "isHome": false
-      },
-      "lastUpdated": "2026-02-21T14:30:00Z"
     },
     {
       "team": "Elche",
@@ -1995,6 +2014,26 @@
       "lastUpdated": "2026-02-20T15:00:00Z"
     },
     {
+      "team": "SV Werder Bremen",
+      "league": "BL1",
+      "baseElo": 1425.851214917926,
+      "oddsAdjustment": 16.1,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1441.9241410976672,
+      "msiLiveRank": 111,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "Eintracht Frankfurt",
+        "date": "2026-12-05T17:30:00Z",
+        "marketWinProb": 0.4050131926121372,
+        "predictedWinProb": 0.23545787044966335,
+        "isHome": false
+      },
+      "lastUpdated": "2026-02-22T16:30:00Z"
+    },
+    {
       "team": "US Cremonese",
       "league": "SA",
       "baseElo": 1441.553248533933,
@@ -2002,7 +2041,7 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1441.553248533933,
-      "msiLiveRank": 111,
+      "msiLiveRank": 112,
       "injuries": null,
       "news": null,
       "nextFixture": null,
@@ -2016,31 +2055,11 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1438.9501479127448,
-      "msiLiveRank": 112,
+      "msiLiveRank": 113,
       "injuries": null,
       "news": null,
       "nextFixture": null,
       "lastUpdated": "2023-06-04T15:00:00Z"
-    },
-    {
-      "team": "Borussia Mönchengladbach",
-      "league": "BL1",
-      "baseElo": 1444.1453000187364,
-      "oddsAdjustment": -6.1,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1438.0083832468674,
-      "msiLiveRank": 113,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "Bayer 04 Leverkusen",
-        "date": "2026-12-05T14:30:00Z",
-        "marketWinProb": 0.1359338061465721,
-        "predictedWinProb": 0.16603837569000218,
-        "isHome": false
-      },
-      "lastUpdated": "2026-02-22T14:30:00Z"
     },
     {
       "team": "Nimes",
@@ -2071,6 +2090,26 @@
       "lastUpdated": "2019-05-18T15:00:00Z"
     },
     {
+      "team": "1. FC Köln",
+      "league": "BL1",
+      "baseElo": 1432.6621360204288,
+      "oddsAdjustment": 4.8,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1437.467312991358,
+      "msiLiveRank": 116,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "FC Augsburg",
+        "date": "2026-12-05T14:30:00Z",
+        "marketWinProb": 0.40608465608465605,
+        "predictedWinProb": 0.320763382350444,
+        "isHome": false
+      },
+      "lastUpdated": "2026-02-21T14:30:00Z"
+    },
+    {
       "team": "Frosinone Calcio",
       "league": "SA",
       "baseElo": 1436.7007906440665,
@@ -2078,31 +2117,11 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1436.7007906440665,
-      "msiLiveRank": 116,
+      "msiLiveRank": 117,
       "injuries": null,
       "news": null,
       "nextFixture": null,
       "lastUpdated": "2024-05-26T18:45:00Z"
-    },
-    {
-      "team": "Levante UD",
-      "league": "PD",
-      "baseElo": 1437.1570487418778,
-      "oddsAdjustment": -1.3,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1435.8584031632904,
-      "msiLiveRank": 117,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "Rayo Vallecano de Madrid",
-        "date": "2026-12-05T15:15:00Z",
-        "marketWinProb": 0.30677290836653387,
-        "predictedWinProb": 0.3174723065789389,
-        "isHome": false
-      },
-      "lastUpdated": "2026-02-22T15:15:00Z"
     },
     {
       "team": "Cádiz CF",
@@ -2119,18 +2138,44 @@
       "lastUpdated": "2024-05-25T16:30:00Z"
     },
     {
-      "team": "Paris FC",
-      "league": "FL1",
-      "baseElo": 1431.8635887569767,
-      "oddsAdjustment": 0,
+      "team": "Levante UD",
+      "league": "PD",
+      "baseElo": 1437.1570487418778,
+      "oddsAdjustment": -1.5,
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
-      "msiLive": 1431.8635887569767,
+      "msiLive": 1435.6954833789166,
       "msiLiveRank": 119,
       "injuries": null,
       "news": null,
-      "nextFixture": null,
-      "lastUpdated": "2026-02-21T18:00:00Z"
+      "nextFixture": {
+        "opponent": "Rayo Vallecano de Madrid",
+        "date": "2026-12-05T15:15:00Z",
+        "marketWinProb": 0.3054448871181939,
+        "predictedWinProb": 0.3174723065789389,
+        "isHome": false
+      },
+      "lastUpdated": "2026-02-22T15:15:00Z"
+    },
+    {
+      "team": "Ipswich Town FC",
+      "league": "PL",
+      "baseElo": 1421.7287346104304,
+      "oddsAdjustment": 9.9,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1431.6613834188806,
+      "msiLiveRank": 120,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "Leeds",
+        "date": "2026-12-05T15:00:00Z",
+        "marketWinProb": 0.21566110397946087,
+        "predictedWinProb": 0.15811611078194188,
+        "isHome": false
+      },
+      "lastUpdated": "2025-05-25T15:00:00Z"
     },
     {
       "team": "AC Chievo Verona",
@@ -2140,7 +2185,7 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1431.5963516444338,
-      "msiLiveRank": 120,
+      "msiLiveRank": 121,
       "injuries": null,
       "news": null,
       "nextFixture": null,
@@ -2154,7 +2199,7 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1431.5588720521682,
-      "msiLiveRank": 121,
+      "msiLiveRank": 122,
       "injuries": null,
       "news": null,
       "nextFixture": null,
@@ -2168,7 +2213,7 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1430.728053375615,
-      "msiLiveRank": 122,
+      "msiLiveRank": 123,
       "injuries": null,
       "news": null,
       "nextFixture": null,
@@ -2182,7 +2227,7 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1429.6634927978678,
-      "msiLiveRank": 123,
+      "msiLiveRank": 124,
       "injuries": null,
       "news": null,
       "nextFixture": null,
@@ -2196,7 +2241,7 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1428.3533545942264,
-      "msiLiveRank": 124,
+      "msiLiveRank": 125,
       "injuries": null,
       "news": null,
       "nextFixture": null,
@@ -2210,31 +2255,11 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1428.3437727093758,
-      "msiLiveRank": 125,
+      "msiLiveRank": 126,
       "injuries": null,
       "news": null,
       "nextFixture": null,
       "lastUpdated": "2019-05-24T15:00:00Z"
-    },
-    {
-      "team": "Venezia FC",
-      "league": "SA",
-      "baseElo": 1404.8753501688188,
-      "oddsAdjustment": 22.6,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1427.4929023865918,
-      "msiLiveRank": 126,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "US Sassuolo Calcio",
-        "date": "2026-12-07T17:30:00Z",
-        "marketWinProb": 0.5863945578231292,
-        "predictedWinProb": 0.3731094269629474,
-        "isHome": true
-      },
-      "lastUpdated": "2025-05-25T18:45:00Z"
     },
     {
       "team": "EA Guingamp",
@@ -2279,6 +2304,46 @@
       "lastUpdated": "2020-03-06T15:00:00Z"
     },
     {
+      "team": "Venezia FC",
+      "league": "SA",
+      "baseElo": 1404.8753501688188,
+      "oddsAdjustment": 19.7,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1424.5710597244577,
+      "msiLiveRank": 130,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "US Sassuolo Calcio",
+        "date": "2026-12-07T17:30:00Z",
+        "marketWinProb": 0.5850340136054422,
+        "predictedWinProb": 0.3731094269629474,
+        "isHome": true
+      },
+      "lastUpdated": "2025-05-25T18:45:00Z"
+    },
+    {
+      "team": "Angers SCO",
+      "league": "FL1",
+      "baseElo": 1441.1940590680072,
+      "oddsAdjustment": -16.8,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1424.436283720513,
+      "msiLiveRank": 131,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "AS Monaco FC",
+        "date": "2026-12-05T19:45:00Z",
+        "marketWinProb": 0.12364945978391356,
+        "predictedWinProb": 0.2604450041690216,
+        "isHome": false
+      },
+      "lastUpdated": "2026-02-22T16:15:00Z"
+    },
+    {
       "team": "Brescia",
       "league": "SA",
       "baseElo": 1423.8029314258156,
@@ -2286,25 +2351,11 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1423.8029314258156,
-      "msiLiveRank": 130,
+      "msiLiveRank": 132,
       "injuries": null,
       "news": null,
       "nextFixture": null,
       "lastUpdated": "2020-08-01T15:00:00Z"
-    },
-    {
-      "team": "Ipswich Town FC",
-      "league": "PL",
-      "baseElo": 1421.7287346104304,
-      "oddsAdjustment": 0,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1421.7287346104304,
-      "msiLiveRank": 131,
-      "injuries": null,
-      "news": null,
-      "nextFixture": null,
-      "lastUpdated": "2025-05-25T15:00:00Z"
     },
     {
       "team": "Wolverhampton Wanderers FC",
@@ -2314,7 +2365,7 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1420.3241001038261,
-      "msiLiveRank": 132,
+      "msiLiveRank": 133,
       "injuries": null,
       "news": null,
       "nextFixture": null,
@@ -2328,31 +2379,11 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1418.5821425811052,
-      "msiLiveRank": 133,
+      "msiLiveRank": 134,
       "injuries": null,
       "news": null,
       "nextFixture": null,
       "lastUpdated": "2020-06-27T15:00:00Z"
-    },
-    {
-      "team": "Angers SCO",
-      "league": "FL1",
-      "baseElo": 1441.1940590680072,
-      "oddsAdjustment": -23.2,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1418.0404032518516,
-      "msiLiveRank": 134,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "AS Monaco FC",
-        "date": "2026-12-05T19:45:00Z",
-        "marketWinProb": 0.12650602409638553,
-        "predictedWinProb": 0.2604450041690216,
-        "isHome": false
-      },
-      "lastUpdated": "2026-02-22T16:15:00Z"
     },
     {
       "team": "Greuther Furth",
@@ -2374,51 +2405,25 @@
       "baseElo": 1414.6585087968672,
       "oddsAdjustment": 0,
       "injuryAdjustment": 0,
-      "newsAdjustment": 0.3,
-      "msiLive": 1414.9585087968671,
+      "newsAdjustment": 0.1,
+      "msiLive": 1414.758508796867,
       "msiLiveRank": 136,
       "injuries": null,
       "news": {
         "eventCount": 1,
-        "totalAdjustment": 0.3,
+        "totalAdjustment": 0.1,
         "topEvents": [
           {
             "type": "manager_appointed",
             "label": "Manager Appointed",
             "headline": "Real Madrid legend Raul named Real Oviedo manager",
             "daysAgo": 20,
-            "decayedImpact": 0.5
+            "decayedImpact": 0.2
           }
         ]
       },
       "nextFixture": null,
       "lastUpdated": "2026-02-21T15:00:00Z"
-    },
-    {
-      "team": "VfL Wolfsburg",
-      "league": "BL1",
-      "baseElo": 1413.334566287067,
-      "oddsAdjustment": 0,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 1.5,
-      "msiLive": 1414.834566287067,
-      "msiLiveRank": 137,
-      "injuries": null,
-      "news": {
-        "eventCount": 1,
-        "totalAdjustment": 1.5,
-        "topEvents": [
-          {
-            "type": "manager_appointed",
-            "label": "Manager Appointed",
-            "headline": "'Frick rejected Wolfsburg before joining Aberdeen' - gossip",
-            "daysAgo": 13,
-            "decayedImpact": 2.5
-          }
-        ]
-      },
-      "nextFixture": null,
-      "lastUpdated": "2026-02-21T14:30:00Z"
     },
     {
       "team": "Holstein Kiel",
@@ -2428,11 +2433,37 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1414.6758133769258,
-      "msiLiveRank": 138,
+      "msiLiveRank": 137,
       "injuries": null,
       "news": null,
       "nextFixture": null,
       "lastUpdated": "2025-05-17T13:30:00Z"
+    },
+    {
+      "team": "VfL Wolfsburg",
+      "league": "BL1",
+      "baseElo": 1413.334566287067,
+      "oddsAdjustment": 0,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 1.3,
+      "msiLive": 1414.634566287067,
+      "msiLiveRank": 138,
+      "injuries": null,
+      "news": {
+        "eventCount": 1,
+        "totalAdjustment": 1.3,
+        "topEvents": [
+          {
+            "type": "manager_appointed",
+            "label": "Manager Appointed",
+            "headline": "'Frick rejected Wolfsburg before joining Aberdeen' - gossip",
+            "daysAgo": 14,
+            "decayedImpact": 2.2
+          }
+        ]
+      },
+      "nextFixture": null,
+      "lastUpdated": "2026-02-21T14:30:00Z"
     },
     {
       "team": "Real Oviedo",
@@ -2561,26 +2592,6 @@
       "lastUpdated": "2025-05-17T19:00:00Z"
     },
     {
-      "team": "AJ Auxerre",
-      "league": "FL1",
-      "baseElo": 1396.170815756924,
-      "oddsAdjustment": 3.3,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1399.4785267325292,
-      "msiLiveRank": 148,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "Olympique de Marseille",
-        "date": "2026-11-29T14:00:00Z",
-        "marketWinProb": 0.3484646194926569,
-        "predictedWinProb": 0.29044158483335014,
-        "isHome": true
-      },
-      "lastUpdated": "2026-02-22T14:00:00Z"
-    },
-    {
       "team": "Clermont Foot 63",
       "league": "FL1",
       "baseElo": 1398.7160907777281,
@@ -2588,11 +2599,31 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1398.7160907777281,
-      "msiLiveRank": 149,
+      "msiLiveRank": 148,
       "injuries": null,
       "news": null,
       "nextFixture": null,
       "lastUpdated": "2024-05-19T19:00:00Z"
+    },
+    {
+      "team": "AJ Auxerre",
+      "league": "FL1",
+      "baseElo": 1396.170815756924,
+      "oddsAdjustment": -1.6,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1394.5887014330146,
+      "msiLiveRank": 149,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "Lille OSC",
+        "date": "2026-12-05T16:15:00Z",
+        "marketWinProb": 0.2178988326848249,
+        "predictedWinProb": 0.20478147840670713,
+        "isHome": false
+      },
+      "lastUpdated": "2026-02-22T14:00:00Z"
     },
     {
       "team": "Spal",
@@ -2805,6 +2836,26 @@
       "lastUpdated": "2024-05-18T13:30:00Z"
     },
     {
+      "team": "AC Monza",
+      "league": "SA",
+      "baseElo": 1310.5069010776726,
+      "oddsAdjustment": 16.9,
+      "injuryAdjustment": 0,
+      "newsAdjustment": 0,
+      "msiLive": 1327.3667089051135,
+      "msiLiveRank": 165,
+      "injuries": null,
+      "news": null,
+      "nextFixture": {
+        "opponent": "Como 1907",
+        "date": "2026-12-05T14:00:00Z",
+        "marketWinProb": 0.17228464419475656,
+        "predictedWinProb": 0.12930952648728652,
+        "isHome": true
+      },
+      "lastUpdated": "2025-05-24T18:45:00Z"
+    },
+    {
       "team": "FC Metz",
       "league": "FL1",
       "baseElo": 1323.1409464957476,
@@ -2812,31 +2863,11 @@
       "injuryAdjustment": 0,
       "newsAdjustment": 0,
       "msiLive": 1323.1409464957476,
-      "msiLiveRank": 165,
+      "msiLiveRank": 166,
       "injuries": null,
       "news": null,
       "nextFixture": null,
       "lastUpdated": "2026-02-21T20:05:00Z"
-    },
-    {
-      "team": "AC Monza",
-      "league": "SA",
-      "baseElo": 1310.5069010776726,
-      "oddsAdjustment": 10.7,
-      "injuryAdjustment": 0,
-      "newsAdjustment": 0,
-      "msiLive": 1321.2078307389845,
-      "msiLiveRank": 166,
-      "injuries": null,
-      "news": null,
-      "nextFixture": {
-        "opponent": "AS Roma",
-        "date": "2026-11-29T17:00:00Z",
-        "marketWinProb": 0.08705612829324169,
-        "predictedWinProb": 0.062196871256523,
-        "isHome": false
-      },
-      "lastUpdated": "2025-05-24T18:45:00Z"
     },
     {
       "team": "Montpellier HSC",

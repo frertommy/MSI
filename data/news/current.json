@@ -1,5 +1,5 @@
 {
-  "computedAt": "2026-11-29T06:18:42.521Z",
+  "computedAt": "2026-11-30T04:08:01.736Z",
   "dampeningFactor": 0.6,
   "capElo": 30,
   "teams": {
@@ -8,13 +8,24 @@
         {
           "type": "star_signing",
           "label": "Star Signing",
+          "headline": "Barcelona battle Arsenal & more for Serie A’s breakout star",
+          "url": "https://getfootballnewsspain.com/barcelona-battle-arsenal-more-for-serie-as-breakout-star/",
+          "source": "Getfootballnewsspain.com",
+          "publishedAt": "2026-11-28T20:05:00Z",
+          "rawImpact": 7.8,
+          "decayedImpact": 7.1,
+          "daysAgo": 1
+        },
+        {
+          "type": "star_signing",
+          "label": "Star Signing",
           "headline": "La Liga’s breakout star is ‘crazy’ to sign for Barcelona",
           "url": "https://getfootballnewsspain.com/la-ligas-breakout-star-is-crazy-to-sign-for-barcelona/",
           "source": "Getfootballnewsspain.com",
           "publishedAt": "2026-11-23T21:55:00Z",
           "rawImpact": 7.8,
-          "decayedImpact": 4.8,
-          "daysAgo": 5
+          "decayedImpact": 4.3,
+          "daysAgo": 6
         },
         {
           "type": "ownership_change",
@@ -24,13 +35,13 @@
           "source": "Goal.com",
           "publishedAt": "2026-11-20T10:37:30Z",
           "rawImpact": 2.1,
-          "decayedImpact": 1.5,
-          "daysAgo": 9
+          "decayedImpact": 1.4,
+          "daysAgo": 10
         }
       ],
-      "totalRawImpact": 9.9,
-      "totalDecayedImpact": 6.3,
-      "newsAdjustment": 3.8
+      "totalRawImpact": 17.7,
+      "totalDecayedImpact": 12.8,
+      "newsAdjustment": 7.7
     },
     "RC Lens": {
       "events": [
@@ -42,13 +53,13 @@
           "source": "Dpa-international.com",
           "publishedAt": "2026-11-12T13:03:45Z",
           "rawImpact": -13,
-          "decayedImpact": -5.8,
-          "daysAgo": 17
+          "decayedImpact": -5.4,
+          "daysAgo": 18
         }
       ],
       "totalRawImpact": -13,
-      "totalDecayedImpact": -5.8,
-      "newsAdjustment": -3.5
+      "totalDecayedImpact": -5.4,
+      "newsAdjustment": -3.2
     },
     "SSC Napoli": {
       "events": [
@@ -60,13 +71,13 @@
           "source": "Goal.com",
           "publishedAt": "2026-11-24T11:10:11Z",
           "rawImpact": -13,
-          "decayedImpact": -10.9,
-          "daysAgo": 5
+          "decayedImpact": -10.5,
+          "daysAgo": 6
         }
       ],
       "totalRawImpact": -13,
-      "totalDecayedImpact": -10.9,
-      "newsAdjustment": -6.6
+      "totalDecayedImpact": -10.5,
+      "newsAdjustment": -6.3
     },
     "Oviedo": {
       "events": [
@@ -78,13 +89,13 @@
           "source": "BBC News",
           "publishedAt": "2026-11-09T16:16:30Z",
           "rawImpact": 8,
-          "decayedImpact": 0.5,
+          "decayedImpact": 0.2,
           "daysAgo": 20
         }
       ],
       "totalRawImpact": 8,
-      "totalDecayedImpact": 0.5,
-      "newsAdjustment": 0.3
+      "totalDecayedImpact": 0.2,
+      "newsAdjustment": 0.1
     },
     "Leeds": {
       "events": [
@@ -96,13 +107,13 @@
           "source": "English Premier League Index - Opta Stats",
           "publishedAt": "2026-11-17T10:50:00Z",
           "rawImpact": 7.8,
-          "decayedImpact": 1.2,
-          "daysAgo": 12
+          "decayedImpact": 0.7,
+          "daysAgo": 13
         }
       ],
       "totalRawImpact": 7.8,
-      "totalDecayedImpact": 1.2,
-      "newsAdjustment": 0.7
+      "totalDecayedImpact": 0.7,
+      "newsAdjustment": 0.4
     },
     "VfL Wolfsburg": {
       "events": [
@@ -114,13 +125,13 @@
           "source": "BBC News",
           "publishedAt": "2026-11-16T08:17:46Z",
           "rawImpact": 6.5,
-          "decayedImpact": 2.5,
-          "daysAgo": 13
+          "decayedImpact": 2.2,
+          "daysAgo": 14
         }
       ],
       "totalRawImpact": 6.5,
-      "totalDecayedImpact": 2.5,
-      "newsAdjustment": 1.5
+      "totalDecayedImpact": 2.2,
+      "newsAdjustment": 1.3
     }
   }
 }
