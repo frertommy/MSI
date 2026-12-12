@@ -1,5 +1,5 @@
 {
-  "computedAt": "2026-12-11T06:23:06.232Z",
+  "computedAt": "2026-12-12T06:21:04.014Z",
   "dampeningFactor": 0.6,
   "capElo": 30,
   "teams": {
@@ -13,8 +13,8 @@
           "source": "Getfootballnewsspain.com",
           "publishedAt": "2026-11-28T20:05:00Z",
           "rawImpact": 7.8,
-          "decayedImpact": 0.9,
-          "daysAgo": 12
+          "decayedImpact": 0.3,
+          "daysAgo": 13
         },
         {
           "type": "ownership_change",
@@ -25,12 +25,12 @@
           "publishedAt": "2026-11-20T10:37:30Z",
           "rawImpact": 2.1,
           "decayedImpact": 0.6,
-          "daysAgo": 21
+          "daysAgo": 22
         }
       ],
       "totalRawImpact": 9.9,
-      "totalDecayedImpact": 1.5,
-      "newsAdjustment": 0.9
+      "totalDecayedImpact": 0.9,
+      "newsAdjustment": 0.5
     },
     "RC Lens": {
       "events": [
@@ -42,13 +42,13 @@
           "source": "Dpa-international.com",
           "publishedAt": "2026-11-12T13:03:45Z",
           "rawImpact": -13,
-          "decayedImpact": -0.6,
-          "daysAgo": 29
+          "decayedImpact": -0.1,
+          "daysAgo": 30
         }
       ],
       "totalRawImpact": -13,
-      "totalDecayedImpact": -0.6,
-      "newsAdjustment": -0.3
+      "totalDecayedImpact": -0.1,
+      "newsAdjustment": -0.1
     },
     "SSC Napoli": {
       "events": [
@@ -60,13 +60,13 @@
           "source": "Goal.com",
           "publishedAt": "2026-11-24T11:10:11Z",
           "rawImpact": -13,
-          "decayedImpact": -5.7,
-          "daysAgo": 17
+          "decayedImpact": -5.3,
+          "daysAgo": 18
         }
       ],
       "totalRawImpact": -13,
-      "totalDecayedImpact": -5.7,
-      "newsAdjustment": -3.4
+      "totalDecayedImpact": -5.3,
+      "newsAdjustment": -3.2
     },
     "Eintracht Frankfurt": {
       "events": [
@@ -78,8 +78,8 @@
           "source": "Goal.com",
           "publishedAt": "2026-12-01T09:44:16Z",
           "rawImpact": 5.2,
-          "decayedImpact": 2.8,
-          "daysAgo": 10
+          "decayedImpact": 2.5,
+          "daysAgo": 11
         },
         {
           "type": "star_signing",
@@ -89,13 +89,13 @@
           "source": "Yahoo Entertainment",
           "publishedAt": "2026-12-01T09:03:38Z",
           "rawImpact": 7.8,
-          "decayedImpact": 2.3,
-          "daysAgo": 10
+          "decayedImpact": 1.7,
+          "daysAgo": 11
         }
       ],
       "totalRawImpact": 13,
-      "totalDecayedImpact": 5,
-      "newsAdjustment": 3
+      "totalDecayedImpact": 4.2,
+      "newsAdjustment": 2.5
     },
     "AS Roma": {
       "events": [
@@ -107,13 +107,13 @@
           "source": "Talkjuve.com",
           "publishedAt": "2026-12-01T21:30:00Z",
           "rawImpact": 7.8,
-          "decayedImpact": 2.6,
-          "daysAgo": 9
+          "decayedImpact": 2,
+          "daysAgo": 10
         }
       ],
       "totalRawImpact": 7.8,
-      "totalDecayedImpact": 2.6,
-      "newsAdjustment": 1.5
+      "totalDecayedImpact": 2,
+      "newsAdjustment": 1.2
     }
   }
 }
