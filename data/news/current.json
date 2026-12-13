@@ -1,21 +1,10 @@
 {
-  "computedAt": "2026-12-12T06:21:04.014Z",
+  "computedAt": "2026-12-13T06:20:56.159Z",
   "dampeningFactor": 0.6,
   "capElo": 30,
   "teams": {
     "FC Barcelona": {
       "events": [
-        {
-          "type": "star_signing",
-          "label": "Star Signing",
-          "headline": "Barcelona battle Arsenal & more for Serie A’s breakout star",
-          "url": "https://getfootballnewsspain.com/barcelona-battle-arsenal-more-for-serie-as-breakout-star/",
-          "source": "Getfootballnewsspain.com",
-          "publishedAt": "2026-11-28T20:05:00Z",
-          "rawImpact": 7.8,
-          "decayedImpact": 0.3,
-          "daysAgo": 13
-        },
         {
           "type": "ownership_change",
           "label": "Ownership Change",
@@ -24,31 +13,13 @@
           "source": "Goal.com",
           "publishedAt": "2026-11-20T10:37:30Z",
           "rawImpact": 2.1,
-          "decayedImpact": 0.6,
-          "daysAgo": 22
+          "decayedImpact": 0.5,
+          "daysAgo": 23
         }
       ],
-      "totalRawImpact": 9.9,
-      "totalDecayedImpact": 0.9,
-      "newsAdjustment": 0.5
-    },
-    "RC Lens": {
-      "events": [
-        {
-          "type": "manager_sacked",
-          "label": "Manager Sacked",
-          "headline": "Pierre Sage sacked as Palace manager after less than five months",
-          "url": "https://dpa-international.com/sports/urn:newsml:dpa.com:20090101:261112-930-985132/",
-          "source": "Dpa-international.com",
-          "publishedAt": "2026-11-12T13:03:45Z",
-          "rawImpact": -13,
-          "decayedImpact": -0.1,
-          "daysAgo": 30
-        }
-      ],
-      "totalRawImpact": -13,
-      "totalDecayedImpact": -0.1,
-      "newsAdjustment": -0.1
+      "totalRawImpact": 2.1,
+      "totalDecayedImpact": 0.5,
+      "newsAdjustment": 0.3
     },
     "SSC Napoli": {
       "events": [
@@ -60,13 +31,13 @@
           "source": "Goal.com",
           "publishedAt": "2026-11-24T11:10:11Z",
           "rawImpact": -13,
-          "decayedImpact": -5.3,
-          "daysAgo": 18
+          "decayedImpact": -4.9,
+          "daysAgo": 19
         }
       ],
       "totalRawImpact": -13,
-      "totalDecayedImpact": -5.3,
-      "newsAdjustment": -3.2
+      "totalDecayedImpact": -4.9,
+      "newsAdjustment": -2.9
     },
     "Eintracht Frankfurt": {
       "events": [
@@ -78,8 +49,8 @@
           "source": "Goal.com",
           "publishedAt": "2026-12-01T09:44:16Z",
           "rawImpact": 5.2,
-          "decayedImpact": 2.5,
-          "daysAgo": 11
+          "decayedImpact": 2.3,
+          "daysAgo": 12
         },
         {
           "type": "star_signing",
@@ -89,13 +60,13 @@
           "source": "Yahoo Entertainment",
           "publishedAt": "2026-12-01T09:03:38Z",
           "rawImpact": 7.8,
-          "decayedImpact": 1.7,
-          "daysAgo": 11
+          "decayedImpact": 1.2,
+          "daysAgo": 12
         }
       ],
       "totalRawImpact": 13,
-      "totalDecayedImpact": 4.2,
-      "newsAdjustment": 2.5
+      "totalDecayedImpact": 3.4,
+      "newsAdjustment": 2.1
     },
     "AS Roma": {
       "events": [
@@ -107,13 +78,31 @@
           "source": "Talkjuve.com",
           "publishedAt": "2026-12-01T21:30:00Z",
           "rawImpact": 7.8,
-          "decayedImpact": 2,
-          "daysAgo": 10
+          "decayedImpact": 1.5,
+          "daysAgo": 11
         }
       ],
       "totalRawImpact": 7.8,
-      "totalDecayedImpact": 2,
-      "newsAdjustment": 1.2
+      "totalDecayedImpact": 1.5,
+      "newsAdjustment": 0.9
+    },
+    "Club Atlético de Madrid": {
+      "events": [
+        {
+          "type": "player_scandal",
+          "label": "Player Scandal",
+          "headline": "Atletico Madrid loanee hits back at critics after calling Real Madrid the biggest club in the world",
+          "url": "https://madriduniversal.com/atletico-madrid-loanee-hits-back-at-critics-after-calling-real-madrid-the-biggest-club-in-the-world/",
+          "source": "Madriduniversal.com",
+          "publishedAt": "2026-12-11T16:15:00Z",
+          "rawImpact": -3.4,
+          "decayedImpact": -3,
+          "daysAgo": 2
+        }
+      ],
+      "totalRawImpact": -3.4,
+      "totalDecayedImpact": -3,
+      "newsAdjustment": -1.8
     }
   }
 }
