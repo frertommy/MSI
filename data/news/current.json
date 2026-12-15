@@ -1,26 +1,8 @@
 {
-  "computedAt": "2026-12-14T06:31:30.451Z",
+  "computedAt": "2026-12-15T06:23:49.739Z",
   "dampeningFactor": 0.6,
   "capElo": 30,
   "teams": {
-    "FC Barcelona": {
-      "events": [
-        {
-          "type": "ownership_change",
-          "label": "Ownership Change",
-          "headline": "Valencia plot shock swoop for Barcelona outcast Marc-Andre ter Stegen as new owners look to make a splash",
-          "url": "https://www.goal.com/en-us/news/valencia-barcelona-andre-ter-stegen-new-owners/blt781321fa91fce812",
-          "source": "Goal.com",
-          "publishedAt": "2026-11-20T10:37:30Z",
-          "rawImpact": 2.1,
-          "decayedImpact": 0.4,
-          "daysAgo": 24
-        }
-      ],
-      "totalRawImpact": 2.1,
-      "totalDecayedImpact": 0.4,
-      "newsAdjustment": 0.3
-    },
     "SSC Napoli": {
       "events": [
         {
@@ -31,13 +13,13 @@
           "source": "Goal.com",
           "publishedAt": "2026-11-24T11:10:11Z",
           "rawImpact": -13,
-          "decayedImpact": -4.4,
-          "daysAgo": 20
+          "decayedImpact": -4,
+          "daysAgo": 21
         }
       ],
       "totalRawImpact": -13,
-      "totalDecayedImpact": -4.4,
-      "newsAdjustment": -2.7
+      "totalDecayedImpact": -4,
+      "newsAdjustment": -2.4
     },
     "Eintracht Frankfurt": {
       "events": [
@@ -49,8 +31,8 @@
           "source": "Goal.com",
           "publishedAt": "2026-12-01T09:44:16Z",
           "rawImpact": 5.2,
-          "decayedImpact": 2,
-          "daysAgo": 13
+          "decayedImpact": 1.8,
+          "daysAgo": 14
         },
         {
           "type": "star_signing",
@@ -60,13 +42,31 @@
           "source": "Yahoo Entertainment",
           "publishedAt": "2026-12-01T09:03:38Z",
           "rawImpact": 7.8,
-          "decayedImpact": 0.6,
-          "daysAgo": 13
+          "decayedImpact": 0.1,
+          "daysAgo": 14
         }
       ],
       "totalRawImpact": 13,
-      "totalDecayedImpact": 2.6,
-      "newsAdjustment": 1.6
+      "totalDecayedImpact": 1.8,
+      "newsAdjustment": 1.1
+    },
+    "FC Barcelona": {
+      "events": [
+        {
+          "type": "ownership_change",
+          "label": "Ownership Change",
+          "headline": "Valencia plot shock swoop for Barcelona outcast Marc-Andre ter Stegen as new owners look to make a splash",
+          "url": "https://www.goal.com/en-us/news/valencia-barcelona-andre-ter-stegen-new-owners/blt781321fa91fce812",
+          "source": "Goal.com",
+          "publishedAt": "2026-11-20T10:37:30Z",
+          "rawImpact": 2.1,
+          "decayedImpact": 0.4,
+          "daysAgo": 25
+        }
+      ],
+      "totalRawImpact": 2.1,
+      "totalDecayedImpact": 0.4,
+      "newsAdjustment": 0.2
     },
     "AS Roma": {
       "events": [
@@ -78,13 +78,13 @@
           "source": "Talkjuve.com",
           "publishedAt": "2026-12-01T21:30:00Z",
           "rawImpact": 7.8,
-          "decayedImpact": 0.9,
-          "daysAgo": 12
+          "decayedImpact": 0.4,
+          "daysAgo": 13
         }
       ],
       "totalRawImpact": 7.8,
-      "totalDecayedImpact": 0.9,
-      "newsAdjustment": 0.5
+      "totalDecayedImpact": 0.4,
+      "newsAdjustment": 0.2
     },
     "Club Atlético de Madrid": {
       "events": [
@@ -96,13 +96,13 @@
           "source": "Madriduniversal.com",
           "publishedAt": "2026-12-11T16:15:00Z",
           "rawImpact": -3.4,
-          "decayedImpact": -2.7,
-          "daysAgo": 3
+          "decayedImpact": -2.5,
+          "daysAgo": 4
         }
       ],
       "totalRawImpact": -3.4,
-      "totalDecayedImpact": -2.7,
-      "newsAdjustment": -1.6
+      "totalDecayedImpact": -2.5,
+      "newsAdjustment": -1.5
     }
   }
 }
