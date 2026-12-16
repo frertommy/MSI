@@ -1,5 +1,5 @@
 {
-  "computedAt": "2026-12-15T06:23:49.739Z",
+  "computedAt": "2026-12-16T06:17:27.125Z",
   "dampeningFactor": 0.6,
   "capElo": 30,
   "teams": {
@@ -13,13 +13,42 @@
           "source": "Goal.com",
           "publishedAt": "2026-11-24T11:10:11Z",
           "rawImpact": -13,
-          "decayedImpact": -4,
-          "daysAgo": 21
+          "decayedImpact": -3.6,
+          "daysAgo": 22
         }
       ],
       "totalRawImpact": -13,
-      "totalDecayedImpact": -4,
-      "newsAdjustment": -2.4
+      "totalDecayedImpact": -3.6,
+      "newsAdjustment": -2.1
+    },
+    "AC Milan": {
+      "events": [
+        {
+          "type": "financial_crisis",
+          "label": "Financial Crisis",
+          "headline": "Galliani elected president of crisis-hit Italian Football Federation",
+          "url": "https://www.aljazeera.com/sports/2026/12/14/galliani-elected-president-of-crisis-hit-italian-football-federation",
+          "source": "Al Jazeera English",
+          "publishedAt": "2026-12-14T15:18:32Z",
+          "rawImpact": -7.8,
+          "decayedImpact": -7.5,
+          "daysAgo": 2
+        },
+        {
+          "type": "financial_crisis",
+          "label": "Financial Crisis",
+          "headline": "Galliani wins FIGC presidency as Italy seeks way out of crisis",
+          "url": "https://www.channelnewsasia.com/sport/galliani-wins-figc-presidency-italy-seeks-way-out-crisis-6715411",
+          "source": "CNA",
+          "publishedAt": "2026-12-14T14:24:04Z",
+          "rawImpact": -7.8,
+          "decayedImpact": -7.5,
+          "daysAgo": 2
+        }
+      ],
+      "totalRawImpact": -15.6,
+      "totalDecayedImpact": -15,
+      "newsAdjustment": -9
     },
     "Eintracht Frankfurt": {
       "events": [
@@ -31,24 +60,13 @@
           "source": "Goal.com",
           "publishedAt": "2026-12-01T09:44:16Z",
           "rawImpact": 5.2,
-          "decayedImpact": 1.8,
-          "daysAgo": 14
-        },
-        {
-          "type": "star_signing",
-          "label": "Star Signing",
-          "headline": "Ex-Frankfurt head of sport Krösche joins AC Milan",
-          "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_57a561c4-c04d-4a8b-b388-cab3d05ed84d",
-          "source": "Yahoo Entertainment",
-          "publishedAt": "2026-12-01T09:03:38Z",
-          "rawImpact": 7.8,
-          "decayedImpact": 0.1,
-          "daysAgo": 14
+          "decayedImpact": 1.5,
+          "daysAgo": 15
         }
       ],
-      "totalRawImpact": 13,
-      "totalDecayedImpact": 1.8,
-      "newsAdjustment": 1.1
+      "totalRawImpact": 5.2,
+      "totalDecayedImpact": 1.5,
+      "newsAdjustment": 0.9
     },
     "FC Barcelona": {
       "events": [
@@ -60,30 +78,12 @@
           "source": "Goal.com",
           "publishedAt": "2026-11-20T10:37:30Z",
           "rawImpact": 2.1,
-          "decayedImpact": 0.4,
-          "daysAgo": 25
+          "decayedImpact": 0.3,
+          "daysAgo": 26
         }
       ],
       "totalRawImpact": 2.1,
-      "totalDecayedImpact": 0.4,
-      "newsAdjustment": 0.2
-    },
-    "AS Roma": {
-      "events": [
-        {
-          "type": "star_signing",
-          "label": "Star Signing",
-          "headline": "Roma is challenging Juventus for Premier League star",
-          "url": "https://talkjuve.com/2026/12/01/roma-is-challenging-juventus-for-premier-league-star/",
-          "source": "Talkjuve.com",
-          "publishedAt": "2026-12-01T21:30:00Z",
-          "rawImpact": 7.8,
-          "decayedImpact": 0.4,
-          "daysAgo": 13
-        }
-      ],
-      "totalRawImpact": 7.8,
-      "totalDecayedImpact": 0.4,
+      "totalDecayedImpact": 0.3,
       "newsAdjustment": 0.2
     },
     "Club Atlético de Madrid": {
@@ -96,13 +96,13 @@
           "source": "Madriduniversal.com",
           "publishedAt": "2026-12-11T16:15:00Z",
           "rawImpact": -3.4,
-          "decayedImpact": -2.5,
-          "daysAgo": 4
+          "decayedImpact": -2.3,
+          "daysAgo": 5
         }
       ],
       "totalRawImpact": -3.4,
-      "totalDecayedImpact": -2.5,
-      "newsAdjustment": -1.5
+      "totalDecayedImpact": -2.3,
+      "newsAdjustment": -1.4
     }
   }
 }
