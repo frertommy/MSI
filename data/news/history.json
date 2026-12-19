@@ -1,33 +1,5 @@
 [
   {
-    "id": "Spal:manager_sacked:2026-10-19:valonbehramiadmitsspallettinowrisksgetti",
-    "type": "manager_sacked",
-    "label": "Manager Sacked",
-    "eloImpact": -25,
-    "decayDays": 30,
-    "headline": "Valon Behrami admits Spalletti now risks getting sacked",
-    "url": "https://talkjuve.com/2026/10/19/valon-behrami-admits-spalletti-now-risks-getting-sacked/",
-    "source": "Talkjuve.com",
-    "publishedAt": "2026-10-19T18:35:00Z",
-    "team": "Spal",
-    "confidence": 0.52,
-    "firstSeen": "2026-10-21T06:29:54.696Z"
-  },
-  {
-    "id": "RC Lens:manager_appointed:2026-10-19:illgiveglenseverythingvowsnewbossferguso",
-    "type": "manager_appointed",
-    "label": "Manager Appointed",
-    "eloImpact": 10,
-    "decayDays": 21,
-    "headline": "I'll give Glens everything, vows new boss Ferguson",
-    "url": "https://www.bbc.co.uk/sport/football/articles/c893zd3rge3po",
-    "source": "BBC News",
-    "publishedAt": "2026-10-19T15:19:49Z",
-    "team": "RC Lens",
-    "confidence": 0.65,
-    "firstSeen": "2026-10-21T06:29:54.696Z"
-  },
-  {
     "id": "SSC Napoli:manager_sacked:2026-10-20:eriktenhagembarrassedbyscottmctominaytra",
     "type": "manager_sacked",
     "label": "Manager Sacked",
@@ -80,20 +52,6 @@
     "source": "Onefootball.com",
     "publishedAt": "2026-10-22T09:46:00Z",
     "team": "Eintracht Frankfurt",
-    "confidence": 0.42,
-    "firstSeen": "2026-10-24T06:27:00.427Z"
-  },
-  {
-    "id": "Olympique de Marseille:player_scandal:2026-10-19:marseillelilleclubstoreslootedduringunre",
-    "type": "player_scandal",
-    "label": "Player Scandal",
-    "eloImpact": -8,
-    "decayDays": 14,
-    "headline": "Marseille, Lille Club Stores Looted During Unrest in France",
-    "url": "https://www.rediff.com/sports/report/french-football-clubs-marseille-lille-condemn-looting-amid-nationwide-unrest/20261019.htm",
-    "source": "Rediff.com",
-    "publishedAt": "2026-10-19T15:30:27Z",
-    "team": "Olympique de Marseille",
     "confidence": 0.42,
     "firstSeen": "2026-10-24T06:27:00.427Z"
   },
@@ -544,5 +502,33 @@
     "team": "Bayer 04 Leverkusen",
     "confidence": 0.42,
     "firstSeen": "2026-12-18T06:17:39.936Z"
+  },
+  {
+    "id": "SS Lazio:fan_unrest:2026-12-17:fanprotestsrelegationfearslazioareseriea",
+    "type": "fan_unrest",
+    "label": "Fan Unrest",
+    "eloImpact": -3,
+    "decayDays": 10,
+    "headline": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko",
+    "source": "BBC News",
+    "publishedAt": "2026-12-17T16:29:22Z",
+    "team": "SS Lazio",
+    "confidence": 0.65,
+    "firstSeen": "2026-12-19T06:15:58.277Z"
+  },
+  {
+    "id": "AFC Bournemouth:star_signing:2026-12-17:goingtobeasuperstarjermaindefoecloneelij",
+    "type": "star_signing",
+    "label": "Star Signing",
+    "eloImpact": 15,
+    "decayDays": 14,
+    "headline": "‘Going to be a superstar’ - Jermain Defoe clone Eli Junior Kroupi backed for next level transfer as Tottenham & Arsenal monitor Bournemouth striker",
+    "url": "https://www.goal.com/en-us/news/superstar-jermain-defoe-clone-eli-junior-kroupi-next-level-transfer-tottenham-arsenal-bournemouth-striker/blt4664fe01bade626b",
+    "source": "Goal.com",
+    "publishedAt": "2026-12-17T11:00:00Z",
+    "team": "AFC Bournemouth",
+    "confidence": 0.52,
+    "firstSeen": "2026-12-19T06:15:58.277Z"
   }
 ]
