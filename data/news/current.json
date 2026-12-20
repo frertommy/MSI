@@ -1,26 +1,8 @@
 {
-  "computedAt": "2026-12-19T06:15:58.277Z",
+  "computedAt": "2026-12-20T06:15:59.866Z",
   "dampeningFactor": 0.6,
   "capElo": 30,
   "teams": {
-    "SSC Napoli": {
-      "events": [
-        {
-          "type": "manager_sacked",
-          "label": "Manager Sacked",
-          "headline": "Enzo Maresca shuts down Massimiliano Allegri's mind games ahead of Man City vs Napoli",
-          "url": "https://www.goal.com/en-us/news/enzo-maresca-massimiliano-allegri-mind-games-man-city-napoli/blt6e86aac750b9327f",
-          "source": "Goal.com",
-          "publishedAt": "2026-11-24T11:10:11Z",
-          "rawImpact": -13,
-          "decayedImpact": -2.3,
-          "daysAgo": 25
-        }
-      ],
-      "totalRawImpact": -13,
-      "totalDecayedImpact": -2.3,
-      "newsAdjustment": -1.4
-    },
     "AC Milan": {
       "events": [
         {
@@ -31,8 +13,8 @@
           "source": "Al Jazeera English",
           "publishedAt": "2026-12-14T15:18:32Z",
           "rawImpact": -7.8,
-          "decayedImpact": -7,
-          "daysAgo": 5
+          "decayedImpact": -6.8,
+          "daysAgo": 6
         },
         {
           "type": "financial_crisis",
@@ -42,13 +24,13 @@
           "source": "CNA",
           "publishedAt": "2026-12-14T14:24:04Z",
           "rawImpact": -7.8,
-          "decayedImpact": -7,
-          "daysAgo": 5
+          "decayedImpact": -6.8,
+          "daysAgo": 6
         }
       ],
       "totalRawImpact": -15.6,
-      "totalDecayedImpact": -14,
-      "newsAdjustment": -8.4
+      "totalDecayedImpact": -13.6,
+      "newsAdjustment": -8.2
     },
     "Eintracht Frankfurt": {
       "events": [
@@ -60,13 +42,13 @@
           "source": "Goal.com",
           "publishedAt": "2026-12-01T09:44:16Z",
           "rawImpact": 5.2,
-          "decayedImpact": 0.8,
-          "daysAgo": 18
+          "decayedImpact": 0.5,
+          "daysAgo": 19
         }
       ],
       "totalRawImpact": 5.2,
-      "totalDecayedImpact": 0.8,
-      "newsAdjustment": 0.5
+      "totalDecayedImpact": 0.5,
+      "newsAdjustment": 0.3
     },
     "Bayer 04 Leverkusen": {
       "events": [
@@ -78,13 +60,13 @@
           "source": "Bulinews.com",
           "publishedAt": "2026-12-16T09:11:00Z",
           "rawImpact": -6.3,
-          "decayedImpact": -5,
-          "daysAgo": 3
+          "decayedImpact": -4.6,
+          "daysAgo": 4
         }
       ],
       "totalRawImpact": -6.3,
-      "totalDecayedImpact": -5,
-      "newsAdjustment": -3
+      "totalDecayedImpact": -4.6,
+      "newsAdjustment": -2.7
     },
     "FC Barcelona": {
       "events": [
@@ -96,16 +78,78 @@
           "source": "Goal.com",
           "publishedAt": "2026-11-20T10:37:30Z",
           "rawImpact": 2.1,
-          "decayedImpact": 0.1,
-          "daysAgo": 29
+          "decayedImpact": 0,
+          "daysAgo": 30
         }
       ],
       "totalRawImpact": 2.1,
-      "totalDecayedImpact": 0.1,
+      "totalDecayedImpact": 0,
       "newsAdjustment": 0
+    },
+    "SSC Napoli": {
+      "events": [
+        {
+          "type": "manager_sacked",
+          "label": "Manager Sacked",
+          "headline": "Enzo Maresca shuts down Massimiliano Allegri's mind games ahead of Man City vs Napoli",
+          "url": "https://www.goal.com/en-us/news/enzo-maresca-massimiliano-allegri-mind-games-man-city-napoli/blt6e86aac750b9327f",
+          "source": "Goal.com",
+          "publishedAt": "2026-11-24T11:10:11Z",
+          "rawImpact": -13,
+          "decayedImpact": -1.8,
+          "daysAgo": 26
+        }
+      ],
+      "totalRawImpact": -13,
+      "totalDecayedImpact": -1.8,
+      "newsAdjustment": -1.1
     },
     "Olympique de Marseille": {
       "events": [
+        {
+          "type": "stadium_issue",
+          "label": "Stadium Issue",
+          "headline": "Marseille fans banned for Celtic Park tie following violence",
+          "url": "https://www.bbc.com/sport/football/articles/cqwy0y94226eo",
+          "source": "BBC News",
+          "publishedAt": "2026-12-18T16:27:54Z",
+          "rawImpact": -1.6,
+          "decayedImpact": -1.3,
+          "daysAgo": 2
+        },
+        {
+          "type": "stadium_issue",
+          "label": "Stadium Issue",
+          "headline": "Marseille ordered to play European games in empty stadium over fan violence",
+          "url": "https://www.aljazeera.com/sports/2026/12/18/marseille-ordered-to-play-european-games-in-empty-stadium-over-fan-violence",
+          "source": "Al Jazeera English",
+          "publishedAt": "2026-12-18T14:49:06Z",
+          "rawImpact": -1.6,
+          "decayedImpact": -1.3,
+          "daysAgo": 2
+        },
+        {
+          "type": "stadium_issue",
+          "label": "Stadium Issue",
+          "headline": "Official | Marseille to play remaining UEFA Europa League games behind closed doors",
+          "url": "https://www.getfootballnewsfrance.com/2026/official-marseille-to-play-remaining-uefa-europa-league-games-behind-closes-doors/",
+          "source": "Get French Football News",
+          "publishedAt": "2026-12-18T14:29:00Z",
+          "rawImpact": -1.3,
+          "decayedImpact": -1.1,
+          "daysAgo": 2
+        },
+        {
+          "type": "stadium_issue",
+          "label": "Stadium Issue",
+          "headline": "Marseille handed suspended European ban, ordered to play behind closed doors",
+          "url": "https://www.channelnewsasia.com/sport/marseille-handed-suspended-european-ban-ordered-play-behind-closed-doors-6725841",
+          "source": "CNA",
+          "publishedAt": "2026-12-18T14:20:52Z",
+          "rawImpact": -1.3,
+          "decayedImpact": -1.1,
+          "daysAgo": 2
+        },
         {
           "type": "player_scandal",
           "label": "Player Scandal",
@@ -114,13 +158,13 @@
           "source": "Goal.com",
           "publishedAt": "2026-12-15T12:04:11Z",
           "rawImpact": -3.4,
-          "decayedImpact": -2.5,
-          "daysAgo": 4
+          "decayedImpact": -2.2,
+          "daysAgo": 5
         }
       ],
-      "totalRawImpact": -3.4,
-      "totalDecayedImpact": -2.5,
-      "newsAdjustment": -1.5
+      "totalRawImpact": -9,
+      "totalDecayedImpact": -6.9,
+      "newsAdjustment": -4.2
     },
     "Club Atlético de Madrid": {
       "events": [
@@ -132,13 +176,13 @@
           "source": "Madriduniversal.com",
           "publishedAt": "2026-12-11T16:15:00Z",
           "rawImpact": -3.4,
-          "decayedImpact": -1.5,
-          "daysAgo": 8
+          "decayedImpact": -1.3,
+          "daysAgo": 9
         }
       ],
       "totalRawImpact": -3.4,
-      "totalDecayedImpact": -1.5,
-      "newsAdjustment": -0.9
+      "totalDecayedImpact": -1.3,
+      "newsAdjustment": -0.8
     },
     "SS Lazio": {
       "events": [
@@ -150,13 +194,13 @@
           "source": "BBC News",
           "publishedAt": "2026-12-17T16:29:22Z",
           "rawImpact": -1.9,
-          "decayedImpact": -1.6,
-          "daysAgo": 2
+          "decayedImpact": -1.4,
+          "daysAgo": 3
         }
       ],
       "totalRawImpact": -1.9,
-      "totalDecayedImpact": -1.6,
-      "newsAdjustment": -1
+      "totalDecayedImpact": -1.4,
+      "newsAdjustment": -0.9
     },
     "AFC Bournemouth": {
       "events": [
@@ -168,13 +212,13 @@
           "source": "Goal.com",
           "publishedAt": "2026-12-17T11:00:00Z",
           "rawImpact": 7.8,
-          "decayedImpact": 6.8,
-          "daysAgo": 2
+          "decayedImpact": 6.2,
+          "daysAgo": 3
         }
       ],
       "totalRawImpact": 7.8,
-      "totalDecayedImpact": 6.8,
-      "newsAdjustment": 4.1
+      "totalDecayedImpact": 6.2,
+      "newsAdjustment": 3.7
     }
   }
 }
