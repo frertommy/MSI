@@ -1,8 +1,88 @@
 {
-  "computedAt": "2026-12-30T06:18:04.843Z",
+  "computedAt": "2026-12-31T06:18:13.864Z",
   "dampeningFactor": 0.6,
   "capElo": 30,
   "teams": {
+    "Borussia Dortmund": {
+      "events": [
+        {
+          "type": "manager_sacked",
+          "label": "Manager Sacked",
+          "headline": "Papers: Everton and Man Utd keen on Stones",
+          "url": "https://www.skysports.com/football/news/13628549/man-utd-and-everton-interested-in-bringing-john-stones-back-to-england-as-doubts-grow-over-lisandro-martinezs-united-future-paper-talk",
+          "source": "Sky Sports",
+          "publishedAt": "2026-12-29T23:39:00Z",
+          "rawImpact": -13,
+          "decayedImpact": -12.4,
+          "daysAgo": 1
+        },
+        {
+          "type": "star_signing",
+          "label": "Star Signing",
+          "headline": "Bayern Munich's secret plan to sign Jude Bellingham revealed as former chief admits failed swoop for Real Madrid star despite ‘specific plan’",
+          "url": "https://www.goal.com/en-us/news/bayern-munich-jude-bellingham-real-madrid/blt35e1d54cd62e020c",
+          "source": "Goal.com",
+          "publishedAt": "2026-12-29T08:44:07Z",
+          "rawImpact": 7.8,
+          "decayedImpact": 6.7,
+          "daysAgo": 2
+        },
+        {
+          "type": "star_signing",
+          "label": "Star Signing",
+          "headline": "Former Bayern Munich director reveals failed attempt to sign Real Madrid megastar before his breakthrough: ‘We made a specific plan’",
+          "url": "https://madriduniversal.com/former-bayern-munich-director-reveals-failed-attempt-to-sign-real-madrid-megastar-before-his-breakthrough-we-made-a-specific-plan/",
+          "source": "Madriduniversal.com",
+          "publishedAt": "2026-12-28T12:40:00Z",
+          "rawImpact": 7.8,
+          "decayedImpact": 6.3,
+          "daysAgo": 3
+        }
+      ],
+      "totalRawImpact": 2.6,
+      "totalDecayedImpact": 0.6,
+      "newsAdjustment": 0.3
+    },
+    "AC Milan": {
+      "events": [
+        {
+          "type": "star_signing",
+          "label": "Star Signing",
+          "headline": "Agent confirms AC Milan’s permanent offer for 20-year-old Real Madrid star: ‘The pressure from them is very strong’",
+          "url": "https://madriduniversal.com/agent-confirms-ac-milans-permanent-offer-for-20-year-old-real-madrid-star-the-pressure-from-them-is-very-strong/",
+          "source": "Madriduniversal.com",
+          "publishedAt": "2026-12-29T07:50:00Z",
+          "rawImpact": 7.8,
+          "decayedImpact": 6.7,
+          "daysAgo": 2
+        },
+        {
+          "type": "financial_crisis",
+          "label": "Financial Crisis",
+          "headline": "Galliani elected president of crisis-hit Italian Football Federation",
+          "url": "https://www.aljazeera.com/sports/2026/12/14/galliani-elected-president-of-crisis-hit-italian-football-federation",
+          "source": "Al Jazeera English",
+          "publishedAt": "2026-12-14T15:18:32Z",
+          "rawImpact": -7.8,
+          "decayedImpact": -4.9,
+          "daysAgo": 17
+        },
+        {
+          "type": "financial_crisis",
+          "label": "Financial Crisis",
+          "headline": "Galliani wins FIGC presidency as Italy seeks way out of crisis",
+          "url": "https://www.channelnewsasia.com/sport/galliani-wins-figc-presidency-italy-seeks-way-out-crisis-6715411",
+          "source": "CNA",
+          "publishedAt": "2026-12-14T14:24:04Z",
+          "rawImpact": -7.8,
+          "decayedImpact": -4.9,
+          "daysAgo": 17
+        }
+      ],
+      "totalRawImpact": -7.8,
+      "totalDecayedImpact": -3.1,
+      "newsAdjustment": -1.9
+    },
     "FC Barcelona": {
       "events": [
         {
@@ -13,8 +93,8 @@
           "source": "English Premier League Index - Opta Stats",
           "publishedAt": "2026-12-28T12:50:00Z",
           "rawImpact": -6.3,
-          "decayedImpact": -6.1,
-          "daysAgo": 2
+          "decayedImpact": -5.9,
+          "daysAgo": 3
         },
         {
           "type": "star_signing",
@@ -24,8 +104,8 @@
           "source": "Barca Blaugranes",
           "publishedAt": "2026-12-27T16:30:00Z",
           "rawImpact": 7.8,
-          "decayedImpact": 6.4,
-          "daysAgo": 3
+          "decayedImpact": 5.8,
+          "daysAgo": 4
         },
         {
           "type": "star_signing",
@@ -35,8 +115,8 @@
           "source": "English Premier League Index - Opta Stats",
           "publishedAt": "2026-12-27T08:50:00Z",
           "rawImpact": 7.8,
-          "decayedImpact": 6.2,
-          "daysAgo": 3
+          "decayedImpact": 5.6,
+          "daysAgo": 4
         },
         {
           "type": "star_signing",
@@ -46,60 +126,13 @@
           "source": "Barcauniversal.com",
           "publishedAt": "2026-12-21T15:23:00Z",
           "rawImpact": 7.8,
-          "decayedImpact": 3,
-          "daysAgo": 9
+          "decayedImpact": 2.4,
+          "daysAgo": 10
         }
       ],
       "totalRawImpact": 17.1,
-      "totalDecayedImpact": 9.5,
-      "newsAdjustment": 5.7
-    },
-    "Borussia Dortmund": {
-      "events": [
-        {
-          "type": "star_signing",
-          "label": "Star Signing",
-          "headline": "Former Bayern Munich director reveals failed attempt to sign Real Madrid megastar before his breakthrough: ‘We made a specific plan’",
-          "url": "https://madriduniversal.com/former-bayern-munich-director-reveals-failed-attempt-to-sign-real-madrid-megastar-before-his-breakthrough-we-made-a-specific-plan/",
-          "source": "Madriduniversal.com",
-          "publishedAt": "2026-12-28T12:40:00Z",
-          "rawImpact": 7.8,
-          "decayedImpact": 6.8,
-          "daysAgo": 2
-        }
-      ],
-      "totalRawImpact": 7.8,
-      "totalDecayedImpact": 6.8,
-      "newsAdjustment": 4.1
-    },
-    "AC Milan": {
-      "events": [
-        {
-          "type": "financial_crisis",
-          "label": "Financial Crisis",
-          "headline": "Galliani elected president of crisis-hit Italian Football Federation",
-          "url": "https://www.aljazeera.com/sports/2026/12/14/galliani-elected-president-of-crisis-hit-italian-football-federation",
-          "source": "Al Jazeera English",
-          "publishedAt": "2026-12-14T15:18:32Z",
-          "rawImpact": -7.8,
-          "decayedImpact": -5.1,
-          "daysAgo": 16
-        },
-        {
-          "type": "financial_crisis",
-          "label": "Financial Crisis",
-          "headline": "Galliani wins FIGC presidency as Italy seeks way out of crisis",
-          "url": "https://www.channelnewsasia.com/sport/galliani-wins-figc-presidency-italy-seeks-way-out-crisis-6715411",
-          "source": "CNA",
-          "publishedAt": "2026-12-14T14:24:04Z",
-          "rawImpact": -7.8,
-          "decayedImpact": -5.1,
-          "daysAgo": 16
-        }
-      ],
-      "totalRawImpact": -15.6,
-      "totalDecayedImpact": -10.2,
-      "newsAdjustment": -6.1
+      "totalDecayedImpact": 8,
+      "newsAdjustment": 4.8
     },
     "AS Roma": {
       "events": [
@@ -111,31 +144,31 @@
           "source": "Empire of The Kop",
           "publishedAt": "2026-12-27T15:15:00Z",
           "rawImpact": 7.8,
-          "decayedImpact": 6.3,
-          "daysAgo": 3
+          "decayedImpact": 5.8,
+          "daysAgo": 4
         }
       ],
       "totalRawImpact": 7.8,
-      "totalDecayedImpact": 6.3,
-      "newsAdjustment": 3.8
+      "totalDecayedImpact": 5.8,
+      "newsAdjustment": 3.5
     },
-    "Bayer 04 Leverkusen": {
+    "Club Atlético de Madrid": {
       "events": [
         {
-          "type": "star_departure",
-          "label": "Star Departure",
-          "headline": "Leverkusen defender set for Wolfsburg move",
-          "url": "https://bulinews.com/leverkusen-defender-set-for-wolfsburg-move",
-          "source": "Bulinews.com",
-          "publishedAt": "2026-12-16T09:11:00Z",
-          "rawImpact": -6.3,
-          "decayedImpact": -0.1,
-          "daysAgo": 14
+          "type": "star_signing",
+          "label": "Star Signing",
+          "headline": "Sunderland hold strong interest in move to re-sign former star",
+          "url": "https://eplindex.com/154489/sunderland-hold-strong-interest-in-move-to-re-sign-former-star.html",
+          "source": "English Premier League Index - Opta Stats",
+          "publishedAt": "2026-12-29T15:50:00Z",
+          "rawImpact": 7.8,
+          "decayedImpact": 6.9,
+          "daysAgo": 2
         }
       ],
-      "totalRawImpact": -6.3,
-      "totalDecayedImpact": -0.1,
-      "newsAdjustment": 0
+      "totalRawImpact": 7.8,
+      "totalDecayedImpact": 6.9,
+      "newsAdjustment": 4.1
     },
     "SS Lazio": {
       "events": [
@@ -147,13 +180,13 @@
           "source": "Yahoo Entertainment",
           "publishedAt": "2026-12-23T11:42:05Z",
           "rawImpact": 4.2,
-          "decayedImpact": 2.8,
-          "daysAgo": 7
+          "decayedImpact": 2.6,
+          "daysAgo": 8
         }
       ],
       "totalRawImpact": 4.2,
-      "totalDecayedImpact": 2.8,
-      "newsAdjustment": 1.7
+      "totalDecayedImpact": 2.6,
+      "newsAdjustment": 1.6
     },
     "AFC Bournemouth": {
       "events": [
@@ -165,13 +198,13 @@
           "source": "Goal.com",
           "publishedAt": "2026-12-17T11:00:00Z",
           "rawImpact": 7.8,
-          "decayedImpact": 0.7,
-          "daysAgo": 13
+          "decayedImpact": 0.1,
+          "daysAgo": 14
         }
       ],
       "totalRawImpact": 7.8,
-      "totalDecayedImpact": 0.7,
-      "newsAdjustment": 0.4
+      "totalDecayedImpact": 0.1,
+      "newsAdjustment": 0.1
     },
     "Paris FC": {
       "events": [
@@ -183,13 +216,13 @@
           "source": "Get French Football News",
           "publishedAt": "2026-12-26T09:55:00Z",
           "rawImpact": 7.8,
-          "decayedImpact": 5.7,
-          "daysAgo": 4
+          "decayedImpact": 5.1,
+          "daysAgo": 5
         }
       ],
       "totalRawImpact": 7.8,
-      "totalDecayedImpact": 5.7,
-      "newsAdjustment": 3.4
+      "totalDecayedImpact": 5.1,
+      "newsAdjustment": 3.1
     },
     "Liverpool FC": {
       "events": [
@@ -201,13 +234,13 @@
           "source": "Empire of The Kop",
           "publishedAt": "2026-12-26T08:39:00Z",
           "rawImpact": 2.6,
-          "decayedImpact": 2.3,
-          "daysAgo": 4
+          "decayedImpact": 2.2,
+          "daysAgo": 5
         }
       ],
       "totalRawImpact": 2.6,
-      "totalDecayedImpact": 2.3,
-      "newsAdjustment": 1.4
+      "totalDecayedImpact": 2.2,
+      "newsAdjustment": 1.3
     }
   }
 }
