@@ -1,5 +1,5 @@
 {
-  "computedAt": "2026-12-31T06:18:13.864Z",
+  "computedAt": "2027-01-01T06:18:53.940Z",
   "dampeningFactor": 0.6,
   "capElo": 30,
   "teams": {
@@ -13,8 +13,8 @@
           "source": "Sky Sports",
           "publishedAt": "2026-12-29T23:39:00Z",
           "rawImpact": -13,
-          "decayedImpact": -12.4,
-          "daysAgo": 1
+          "decayedImpact": -12,
+          "daysAgo": 2
         },
         {
           "type": "star_signing",
@@ -24,8 +24,8 @@
           "source": "Goal.com",
           "publishedAt": "2026-12-29T08:44:07Z",
           "rawImpact": 7.8,
-          "decayedImpact": 6.7,
-          "daysAgo": 2
+          "decayedImpact": 6.2,
+          "daysAgo": 3
         },
         {
           "type": "star_signing",
@@ -35,13 +35,13 @@
           "source": "Madriduniversal.com",
           "publishedAt": "2026-12-28T12:40:00Z",
           "rawImpact": 7.8,
-          "decayedImpact": 6.3,
-          "daysAgo": 3
+          "decayedImpact": 5.7,
+          "daysAgo": 4
         }
       ],
       "totalRawImpact": 2.6,
-      "totalDecayedImpact": 0.6,
-      "newsAdjustment": 0.3
+      "totalDecayedImpact": -0.1,
+      "newsAdjustment": -0.1
     },
     "AC Milan": {
       "events": [
@@ -53,8 +53,8 @@
           "source": "Madriduniversal.com",
           "publishedAt": "2026-12-29T07:50:00Z",
           "rawImpact": 7.8,
-          "decayedImpact": 6.7,
-          "daysAgo": 2
+          "decayedImpact": 6.2,
+          "daysAgo": 3
         },
         {
           "type": "financial_crisis",
@@ -64,8 +64,8 @@
           "source": "Al Jazeera English",
           "publishedAt": "2026-12-14T15:18:32Z",
           "rawImpact": -7.8,
-          "decayedImpact": -4.9,
-          "daysAgo": 17
+          "decayedImpact": -4.7,
+          "daysAgo": 18
         },
         {
           "type": "financial_crisis",
@@ -75,13 +75,13 @@
           "source": "CNA",
           "publishedAt": "2026-12-14T14:24:04Z",
           "rawImpact": -7.8,
-          "decayedImpact": -4.9,
-          "daysAgo": 17
+          "decayedImpact": -4.7,
+          "daysAgo": 18
         }
       ],
       "totalRawImpact": -7.8,
-      "totalDecayedImpact": -3.1,
-      "newsAdjustment": -1.9
+      "totalDecayedImpact": -3.3,
+      "newsAdjustment": -2
     },
     "FC Barcelona": {
       "events": [
@@ -93,8 +93,8 @@
           "source": "English Premier League Index - Opta Stats",
           "publishedAt": "2026-12-28T12:50:00Z",
           "rawImpact": -6.3,
-          "decayedImpact": -5.9,
-          "daysAgo": 3
+          "decayedImpact": -5.8,
+          "daysAgo": 4
         },
         {
           "type": "star_signing",
@@ -104,8 +104,8 @@
           "source": "Barca Blaugranes",
           "publishedAt": "2026-12-27T16:30:00Z",
           "rawImpact": 7.8,
-          "decayedImpact": 5.8,
-          "daysAgo": 4
+          "decayedImpact": 5.3,
+          "daysAgo": 5
         },
         {
           "type": "star_signing",
@@ -115,8 +115,8 @@
           "source": "English Premier League Index - Opta Stats",
           "publishedAt": "2026-12-27T08:50:00Z",
           "rawImpact": 7.8,
-          "decayedImpact": 5.6,
-          "daysAgo": 4
+          "decayedImpact": 5.1,
+          "daysAgo": 5
         },
         {
           "type": "star_signing",
@@ -126,13 +126,13 @@
           "source": "Barcauniversal.com",
           "publishedAt": "2026-12-21T15:23:00Z",
           "rawImpact": 7.8,
-          "decayedImpact": 2.4,
-          "daysAgo": 10
+          "decayedImpact": 1.9,
+          "daysAgo": 11
         }
       ],
       "totalRawImpact": 17.1,
-      "totalDecayedImpact": 8,
-      "newsAdjustment": 4.8
+      "totalDecayedImpact": 6.4,
+      "newsAdjustment": 3.9
     },
     "AS Roma": {
       "events": [
@@ -144,13 +144,13 @@
           "source": "Empire of The Kop",
           "publishedAt": "2026-12-27T15:15:00Z",
           "rawImpact": 7.8,
-          "decayedImpact": 5.8,
-          "daysAgo": 4
+          "decayedImpact": 5.2,
+          "daysAgo": 5
         }
       ],
       "totalRawImpact": 7.8,
-      "totalDecayedImpact": 5.8,
-      "newsAdjustment": 3.5
+      "totalDecayedImpact": 5.2,
+      "newsAdjustment": 3.1
     },
     "Club Atlético de Madrid": {
       "events": [
@@ -162,13 +162,13 @@
           "source": "English Premier League Index - Opta Stats",
           "publishedAt": "2026-12-29T15:50:00Z",
           "rawImpact": 7.8,
-          "decayedImpact": 6.9,
-          "daysAgo": 2
+          "decayedImpact": 6.3,
+          "daysAgo": 3
         }
       ],
       "totalRawImpact": 7.8,
-      "totalDecayedImpact": 6.9,
-      "newsAdjustment": 4.1
+      "totalDecayedImpact": 6.3,
+      "newsAdjustment": 3.8
     },
     "SS Lazio": {
       "events": [
@@ -180,31 +180,13 @@
           "source": "Yahoo Entertainment",
           "publishedAt": "2026-12-23T11:42:05Z",
           "rawImpact": 4.2,
-          "decayedImpact": 2.6,
-          "daysAgo": 8
+          "decayedImpact": 2.4,
+          "daysAgo": 9
         }
       ],
       "totalRawImpact": 4.2,
-      "totalDecayedImpact": 2.6,
-      "newsAdjustment": 1.6
-    },
-    "AFC Bournemouth": {
-      "events": [
-        {
-          "type": "star_signing",
-          "label": "Star Signing",
-          "headline": "‘Going to be a superstar’ - Jermain Defoe clone Eli Junior Kroupi backed for next level transfer as Tottenham & Arsenal monitor Bournemouth striker",
-          "url": "https://www.goal.com/en-us/news/superstar-jermain-defoe-clone-eli-junior-kroupi-next-level-transfer-tottenham-arsenal-bournemouth-striker/blt4664fe01bade626b",
-          "source": "Goal.com",
-          "publishedAt": "2026-12-17T11:00:00Z",
-          "rawImpact": 7.8,
-          "decayedImpact": 0.1,
-          "daysAgo": 14
-        }
-      ],
-      "totalRawImpact": 7.8,
-      "totalDecayedImpact": 0.1,
-      "newsAdjustment": 0.1
+      "totalDecayedImpact": 2.4,
+      "newsAdjustment": 1.5
     },
     "Paris FC": {
       "events": [
@@ -216,13 +198,13 @@
           "source": "Get French Football News",
           "publishedAt": "2026-12-26T09:55:00Z",
           "rawImpact": 7.8,
-          "decayedImpact": 5.1,
-          "daysAgo": 5
+          "decayedImpact": 4.5,
+          "daysAgo": 6
         }
       ],
       "totalRawImpact": 7.8,
-      "totalDecayedImpact": 5.1,
-      "newsAdjustment": 3.1
+      "totalDecayedImpact": 4.5,
+      "newsAdjustment": 2.7
     },
     "Liverpool FC": {
       "events": [
@@ -234,12 +216,12 @@
           "source": "Empire of The Kop",
           "publishedAt": "2026-12-26T08:39:00Z",
           "rawImpact": 2.6,
-          "decayedImpact": 2.2,
-          "daysAgo": 5
+          "decayedImpact": 2.1,
+          "daysAgo": 6
         }
       ],
       "totalRawImpact": 2.6,
-      "totalDecayedImpact": 2.2,
+      "totalDecayedImpact": 2.1,
       "newsAdjustment": 1.3
     }
   }
